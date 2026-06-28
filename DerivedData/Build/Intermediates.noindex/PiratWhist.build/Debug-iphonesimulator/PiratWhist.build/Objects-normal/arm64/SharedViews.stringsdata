@@ -1,0 +1,24 @@
+{
+  "source": "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/PiratWhist/SharedViews.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Forrige spil",
+        "location": {
+          "startingColumn": 33,
+          "startingLine": 96
+        }
+      },
+      {
+        "comment": "",
+        "key": "Næste spil",
+        "location": {
+          "startingColumn": 33,
+          "startingLine": 125
+        }
+      }
+    ]
+  },
+  "version": 1
+}

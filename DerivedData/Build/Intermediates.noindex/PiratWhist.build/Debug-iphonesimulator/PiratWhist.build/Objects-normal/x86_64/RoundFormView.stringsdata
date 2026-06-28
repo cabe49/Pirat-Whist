@@ -1,0 +1,144 @@
+{
+  "source": "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/PiratWhist/RoundFormView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Registrering",
+        "location": {
+          "startingColumn": 53,
+          "startingLine": 123
+        }
+      },
+      {
+        "comment": "",
+        "key": "Omgang %lld",
+        "location": {
+          "startingColumn": 70,
+          "startingLine": 123
+        }
+      },
+      {
+        "comment": "",
+        "key": "Omgang",
+        "location": {
+          "startingColumn": 29,
+          "startingLine": 50
+        }
+      },
+      {
+        "comment": "",
+        "key": "Point",
+        "location": {
+          "startingColumn": 29,
+          "startingLine": 95
+        }
+      },
+      {
+        "comment": "",
+        "key": "Melder",
+        "location": {
+          "startingColumn": 32,
+          "startingLine": 51
+        }
+      },
+      {
+        "comment": "",
+        "key": "Makker",
+        "location": {
+          "startingColumn": 32,
+          "startingLine": 60
+        }
+      },
+      {
+        "comment": "",
+        "key": "Melding",
+        "location": {
+          "startingColumn": 32,
+          "startingLine": 72
+        }
+      },
+      {
+        "comment": "",
+        "key": "Makker lagt kort",
+        "location": {
+          "startingColumn": 32,
+          "startingLine": 81
+        }
+      },
+      {
+        "comment": "",
+        "key": "Klør/uden trumf",
+        "location": {
+          "startingColumn": 32,
+          "startingLine": 84
+        }
+      },
+      {
+        "comment": "",
+        "key": "Antal vip",
+        "location": {
+          "startingColumn": 44,
+          "startingLine": 87
+        }
+      },
+      {
+        "comment": "",
+        "key": "Antal stik",
+        "location": {
+          "startingColumn": 44,
+          "startingLine": 91
+        }
+      },
+      {
+        "comment": "",
+        "key": "Grundpoint",
+        "location": {
+          "startingColumn": 40,
+          "startingLine": 97
+        }
+      },
+      {
+        "comment": "",
+        "key": "Multiplikator",
+        "location": {
+          "startingColumn": 40,
+          "startingLine": 98
+        }
+      },
+      {
+        "comment": "",
+        "key": "Godkend",
+        "location": {
+          "startingColumn": 58,
+          "startingLine": 105
+        }
+      },
+      {
+        "comment": "",
+        "key": "Opdater",
+        "location": {
+          "startingColumn": 70,
+          "startingLine": 105
+        }
+      },
+      {
+        "comment": "",
+        "key": "Slet omgang",
+        "location": {
+          "startingColumn": 39,
+          "startingLine": 115
+        }
+      },
+      {
+        "comment": "",
+        "key": "Ny omgang",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 132
+        }
+      }
+    ]
+  },
+  "version": 1
+}

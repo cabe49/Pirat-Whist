@@ -1,0 +1,109 @@
+{
+  "" : {
+    "diagnostics" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/PiratWhist-primary.dia",
+    "emit-module-dependencies" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/PiratWhist-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/PiratWhist-primary-emit-module.dia",
+    "pch" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/PiratWhist-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/PiratWhist-primary.swiftdeps"
+  },
+  "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "const-values" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftconstvalues",
+    "dependencies" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/GeneratedAssetSymbols.d",
+    "diagnostics" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/GeneratedAssetSymbols.dia",
+    "index-unit-output-path" : "/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "swift-dependencies" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftdeps",
+    "swiftmodule" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/GeneratedAssetSymbols~partial.swiftmodule"
+  },
+  "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/PiratWhist/ContentView.swift" : {
+    "const-values" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/ContentView.swiftconstvalues",
+    "dependencies" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/ContentView.d",
+    "diagnostics" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/ContentView.dia",
+    "index-unit-output-path" : "/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/ContentView.o",
+    "llvm-bc" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/ContentView.bc",
+    "object" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/ContentView.o",
+    "swift-dependencies" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/ContentView.swiftdeps",
+    "swiftmodule" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/ContentView~partial.swiftmodule"
+  },
+  "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/PiratWhist/GameListView.swift" : {
+    "const-values" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/GameListView.swiftconstvalues",
+    "dependencies" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/GameListView.d",
+    "diagnostics" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/GameListView.dia",
+    "index-unit-output-path" : "/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/GameListView.o",
+    "llvm-bc" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/GameListView.bc",
+    "object" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/GameListView.o",
+    "swift-dependencies" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/GameListView.swiftdeps",
+    "swiftmodule" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/GameListView~partial.swiftmodule"
+  },
+  "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/PiratWhist/GameStore.swift" : {
+    "const-values" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/GameStore.swiftconstvalues",
+    "dependencies" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/GameStore.d",
+    "diagnostics" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/GameStore.dia",
+    "index-unit-output-path" : "/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/GameStore.o",
+    "llvm-bc" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/GameStore.bc",
+    "object" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/GameStore.o",
+    "swift-dependencies" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/GameStore.swiftdeps",
+    "swiftmodule" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/GameStore~partial.swiftmodule"
+  },
+  "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/PiratWhist/Models.swift" : {
+    "const-values" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/Models.swiftconstvalues",
+    "dependencies" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/Models.d",
+    "diagnostics" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/Models.dia",
+    "index-unit-output-path" : "/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/Models.o",
+    "llvm-bc" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/Models.bc",
+    "object" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/Models.o",
+    "swift-dependencies" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/Models.swiftdeps",
+    "swiftmodule" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/Models~partial.swiftmodule"
+  },
+  "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/PiratWhist/PiratWhistApp.swift" : {
+    "const-values" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/PiratWhistApp.swiftconstvalues",
+    "dependencies" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/PiratWhistApp.d",
+    "diagnostics" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/PiratWhistApp.dia",
+    "index-unit-output-path" : "/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/PiratWhistApp.o",
+    "llvm-bc" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/PiratWhistApp.bc",
+    "object" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/PiratWhistApp.o",
+    "swift-dependencies" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/PiratWhistApp.swiftdeps",
+    "swiftmodule" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/PiratWhistApp~partial.swiftmodule"
+  },
+  "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/PiratWhist/RoundFormView.swift" : {
+    "const-values" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/RoundFormView.swiftconstvalues",
+    "dependencies" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/RoundFormView.d",
+    "diagnostics" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/RoundFormView.dia",
+    "index-unit-output-path" : "/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/RoundFormView.o",
+    "llvm-bc" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/RoundFormView.bc",
+    "object" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/RoundFormView.o",
+    "swift-dependencies" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/RoundFormView.swiftdeps",
+    "swiftmodule" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/RoundFormView~partial.swiftmodule"
+  },
+  "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/PiratWhist/RoundListView.swift" : {
+    "const-values" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/RoundListView.swiftconstvalues",
+    "dependencies" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/RoundListView.d",
+    "diagnostics" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/RoundListView.dia",
+    "index-unit-output-path" : "/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/RoundListView.o",
+    "llvm-bc" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/RoundListView.bc",
+    "object" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/RoundListView.o",
+    "swift-dependencies" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/RoundListView.swiftdeps",
+    "swiftmodule" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/RoundListView~partial.swiftmodule"
+  },
+  "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/PiratWhist/Scoring.swift" : {
+    "const-values" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/Scoring.swiftconstvalues",
+    "dependencies" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/Scoring.d",
+    "diagnostics" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/Scoring.dia",
+    "index-unit-output-path" : "/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/Scoring.o",
+    "llvm-bc" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/Scoring.bc",
+    "object" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/Scoring.o",
+    "swift-dependencies" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/Scoring.swiftdeps",
+    "swiftmodule" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/Scoring~partial.swiftmodule"
+  },
+  "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/PiratWhist/SharedViews.swift" : {
+    "const-values" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/SharedViews.swiftconstvalues",
+    "dependencies" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/SharedViews.d",
+    "diagnostics" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/SharedViews.dia",
+    "index-unit-output-path" : "/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/SharedViews.o",
+    "llvm-bc" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/SharedViews.bc",
+    "object" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/SharedViews.o",
+    "swift-dependencies" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/SharedViews.swiftdeps",
+    "swiftmodule" : "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/DerivedData/Build/Intermediates.noindex/PiratWhist.build/Debug-iphonesimulator/PiratWhist.build/Objects-normal/arm64/SharedViews~partial.swiftmodule"
+  }
+}

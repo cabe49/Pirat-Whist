@@ -1,0 +1,48 @@
+{
+  "source": "/Users/ole/Documents/Codex/2026-06-17/piratwhist-regler-dette-er-reglerne-for/PiratWhist/RoundListView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Omgange",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 67
+        }
+      },
+      {
+        "comment": "",
+        "key": "Omgange",
+        "location": {
+          "startingColumn": 33,
+          "startingLine": 39
+        }
+      },
+      {
+        "comment": "",
+        "key": "Slet",
+        "location": {
+          "startingColumn": 47,
+          "startingLine": 52
+        }
+      },
+      {
+        "comment": "",
+        "key": "Ny omgang",
+        "location": {
+          "startingColumn": 31,
+          "startingLine": 74
+        }
+      },
+      {
+        "comment": "",
+        "key": "Omgang %lld",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 105
+        }
+      }
+    ]
+  },
+  "version": 1
+}
