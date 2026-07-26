@@ -1,47 +1,54 @@
 import SwiftUI
+import SwiftData
 
 struct GameSummaryStatisticsView: View {
+    @ObservedObject private var settings = AppSettings.shared
+    @Query(sort: \Player.name) private var players: [Player]
     let game: Game
 
     var body: some View {
-        Section("Kampens statistik") {
-            if let winner = GameStatisticsEngine.rankings(in: game).first {
-                StatisticValueCard(title: "Vinder") {
-                    HStack {
-                        Label(winner.name, systemImage: "crown.fill")
-                            .font(.title2.bold())
-
-                        Spacer()
-
-                        Text("\(winner.score)")
-                            .font(.title2.bold())
-                    }
-                }
-            }
+        Section() {
 
             StatisticValueCard(title: "Podie") {
-                VStack(alignment: .leading, spacing: 12) {
-                    ForEach(
-                        Array(GameStatisticsEngine.rankings(in: game).prefix(3).enumerated()),
-                        id: \.element.id
-                    ) { index, player in
-                        HStack {
-                            Text(medal(for: index + 1))
-                                .font(.title3)
-                                .frame(width: 28)
+                let rankings = Array(GameStatisticsEngine.rankings(in: game).prefix(settings.statisticsTopCount).enumerated())
 
-                            Text(player.name)
+                VStack(spacing: 10) {
+                    ForEach(rankings, id: \.element.id) { index, player in
+                        HStack(spacing: 12) {
+                            Image(systemName: podiumIcon(for: index + 1))
+                                .font(FontProvider.scoreFont(for: index))
+                                .foregroundStyle(podiumColor(for: index))
+                                .frame(width: 32)
+                            
+                            VStack(alignment: .leading, spacing: 2) {
+                                Text(player.name)
+                                    .font(FontProvider.scoreFont(for: index))
+                                    .foregroundStyle(.black)
+                                if index == 0 {
+                                    Text("Vinder")
+                                        .font(.caption2.weight(.semibold))
+                                        .foregroundStyle(.secondary)
+                                }
+                            }
 
                             Spacer()
 
                             Text("\(player.score)")
-                                .fontWeight(.semibold)
+                                .font(FontProvider.scoreFont(for: index))
+                                .foregroundStyle(.black)
+                                .monospacedDigit()
                         }
+                        .padding(.vertical, index == 0 ? 8 : 4)
+                        .padding(.horizontal, 10)
+                        .background(
+                            RoundedRectangle(cornerRadius: 12)
+                                .fill(index == 0 ? Color.yellow.opacity(0.12) : Color.clear)
+                        )
                     }
                 }
             }
-
-            StatisticValueCard(title: "Største sejrsmargin") {
+            
+            StatisticValueCard(title: String(localized: "Største sejrsmargin")) {
                 Text("\(GameStatisticsEngine.winningMargin(in: game))")
                     .font(.system(size: 40, weight: .bold, design: .rounded))
 
@@ -50,54 +57,49 @@ struct GameSummaryStatisticsView: View {
                     .foregroundStyle(.secondary)
             }
 
-            if let bestRound = GameStatisticsEngine.bestRoundScores(in: [game]).first {
-                StatisticValueCard(title: "Bedste runde") {
-                    HStack {
-                        VStack(alignment: .leading, spacing: 2) {
-                            Text(bestRound.name)
-                                .font(.title2.bold())
-
-                            Text("Runde \(bestRound.roundNumber)")
-                                .font(.caption)
-                                .foregroundStyle(.secondary)
-                        }
-
-                        Spacer()
-
-                        Text("\(bestRound.score)")
-                            .font(.system(size: 34, weight: .bold, design: .rounded))
-                    }
+            HStack(spacing: 6) {
+                if let record = GameStatisticsEngine.bestRoundRecord(in: game) {
+                    StatMiniCard(
+                        title: String(localized: "Bedste runde"),
+                        value: "+\(record.value)",
+                        subtitle: record.title,
+                        systemImage: "star.circle.fill",
+                        tint: .green
+                    )
+                }
+                
+                if let record = GameStatisticsEngine.worstRoundRecord(in: game) {
+                    StatMiniCard(
+                        title: String(localized: "Værste runde"),
+                        value: "\(record.value)",
+                        subtitle: record.title,
+                        systemImage: "exclamationmark.circle.fill",
+                        tint: .red
+                    )
                 }
             }
-
-            if let worstRound = GameStatisticsEngine.worstRoundScores(in: [game]).first {
-                StatisticValueCard(title: "Værste runde") {
-                    HStack {
-                        VStack(alignment: .leading, spacing: 2) {
-                            Text(worstRound.name)
-                                .font(.title2.bold())
-
-                            Text("Runde \(worstRound.roundNumber)")
-                                .font(.caption)
-                                .foregroundStyle(.secondary)
-                        }
-
-                        Spacer()
-
-                        Text("\(worstRound.score)")
-                            .font(.system(size: 34, weight: .bold, design: .rounded))
-                    }
-                }
-            }
-
+            
             StatisticsCard {
                 Text("Pointudvikling")
                     .font(.headline)
 
                 ScoreDevelopmentChart(
-                    points: GameStatisticsEngine.scoreDevelopment(for: game)
+                    points: GameStatisticsEngine.scoreDevelopment(for: game),
+                    players: players
                 )
             }
+        } header: {
+        
+            StatsSectionHeader(title: String(localized: "Kampens statistik"),
+                               subtitle: String(localized: "Nøgletal for det valgte spil"),
+                               systemImage: "chart.bar.fill"
+           )
+            
         }
     }
+}
+
+#Preview("Game summary statistics") {
+    GameSummaryStatisticsView(
+        game: PreviewData.game1)
 }

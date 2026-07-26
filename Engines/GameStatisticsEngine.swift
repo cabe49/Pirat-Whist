@@ -125,6 +125,17 @@ struct GameRecord: Identifiable {
     let subtitle: String
 }
 
+struct ScoreRecord {
+    let name: String
+    let score: Int
+}
+
+struct RoundRecord {
+    let roundNumber: Int
+    let title: String
+    let value: Int
+}
+
 enum GameStatisticsEngine {
     
     static func scoreDevelopment(for game: Game) -> [PlayerScorePoint] {
@@ -645,6 +656,7 @@ enum GameStatisticsEngine {
                 return $0.rounds > $1.rounds
             }
     }
+    
     static func worstPartnerPairs(in games: [Game]) -> [PartnerPairStatistic] {
         bestPartnerPairs(in: games)
             .sorted {
@@ -746,3 +758,73 @@ enum GameStatisticsEngine {
     }
 }
 
+extension GameStatisticsEngine {
+    
+    static func scoreRecords(in game: Game) -> [ScoreRecord] {
+        [
+            ScoreRecord(name: game.name(for: 1), score: game.result1),
+            ScoreRecord(name: game.name(for: 2), score: game.result2),
+            ScoreRecord(name: game.name(for: 3), score: game.result3),
+            ScoreRecord(name: game.name(for: 4), score: game.result4),
+            ScoreRecord(name: game.name(for: 5), score: game.result5)
+        ]
+    }
+
+    static func highestScoreRecord(in game: Game) -> ScoreRecord? {
+        scoreRecords(in: game)
+            .max(by: { $0.score < $1.score })
+    }
+
+    static func lowestScoreRecord(in game: Game) -> ScoreRecord? {
+        scoreRecords(in: game)
+            .min(by: { $0.score < $1.score })
+    }
+
+    static func largestWinningMargin(in game: Game) -> Int {
+        let scores = scoreRecords(in: game)
+            .map(\.score)
+            .sorted(by: >)
+
+        guard scores.count >= 2 else { return 0 }
+
+        return scores[0] - scores[1]
+    }
+
+    static func largestWinningMarginRecord(in game: Game) -> ScoreRecord? {
+        guard let winner = highestScoreRecord(in: game) else {
+            return nil
+        }
+
+        return ScoreRecord(
+            name: winner.name,
+            score: largestWinningMargin(in: game)
+        )
+    }
+}
+
+extension GameStatisticsEngine {
+
+    static func bestRoundRecord(in game: Game) -> RoundRecord? {
+        game.rounds
+            .map { round in
+                RoundRecord(
+                    roundNumber: round.roundNumber,
+                    title: String(localized: "Runde \(round.roundNumber)"),
+                    value: round.points.max() ?? 0
+                )
+            }
+            .max(by: { $0.value < $1.value })
+    }
+
+    static func worstRoundRecord(in game: Game) -> RoundRecord? {
+        game.rounds
+            .map { round in
+                RoundRecord(
+                    roundNumber: round.roundNumber,
+                    title: String(localized: "Runde \(round.roundNumber)"),
+                    value: round.points.min() ?? 0
+                )
+            }
+            .min(by: { $0.value < $1.value })
+    }
+}

@@ -11,7 +11,7 @@ final class Round {
     var declarer: Int
     var partner: Int
     var bidRawValue: Int
-    var DeclarerAlone: Bool
+    var declarerAlone: Bool
     var trumpDoubled: Bool
     var flipCount: Int
     var tricks: Int
@@ -31,7 +31,7 @@ final class Round {
         declarer: Int,
         partner: Int,
         bid: Bid,
-        DeclarerAlone: Bool,
+        declarerAlone: Bool,
         trumpDoubled: Bool,
         flipCount: Int,
         tricks: Int,
@@ -45,7 +45,7 @@ final class Round {
         self.declarer = declarer
         self.partner = partner
         self.bidRawValue = bid.rawValue
-        self.DeclarerAlone = DeclarerAlone
+        self.declarerAlone = declarerAlone
         self.trumpDoubled = trumpDoubled
         self.flipCount = flipCount
         self.tricks = tricks

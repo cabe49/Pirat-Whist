@@ -1,0 +1,2154 @@
+{
+  "sourceLanguage" : "da",
+  "strings" : {
+    "    Ingen af spillerne i spillet har en mailadresse.\n    Mail med spildata kan derfor ikke sendes." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "None of the players in the game have an email address.\n    Therefore, emails containing game data cannot be sent."
+          }
+        }
+      }
+    },
+    " Fejl backup: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Backup error: %@"
+          }
+        }
+      }
+    },
+    "#%lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "#%lld"
+          }
+        }
+      }
+    },
+    "%@ + %@" : {
+      "localizations" : {
+        "da" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ + %2$@"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@ + %2$@"
+          }
+        }
+      }
+    },
+    "%lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld"
+          }
+        }
+      }
+    },
+    "%lld point" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld point"
+          }
+        }
+      }
+    },
+    "%lld runder" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld rounds"
+          }
+        }
+      }
+    },
+    "%lld stik" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld ticks"
+          }
+        }
+      }
+    },
+    "%lld. plads" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld place"
+          }
+        }
+      }
+    },
+    "7 stik" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "7 tricks"
+          }
+        }
+      }
+    },
+    "8 stik" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "8 tricks"
+          }
+        }
+      }
+    },
+    "9 stik" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "9 tricks"
+          }
+        }
+      }
+    },
+    "10 stik" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "10 tricks"
+          }
+        }
+      }
+    },
+    "11 stik" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "11 tricks"
+          }
+        }
+      }
+    },
+    "12 stik" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "12 tricks"
+          }
+        }
+      }
+    },
+    "13 stik" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "13 tricks"
+          }
+        }
+      }
+    },
+    "Adresse" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Address"
+          }
+        }
+      }
+    },
+    "Aktiv spiller" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Active player"
+          }
+        }
+      }
+    },
+    "Aktive spillere" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Active players"
+          }
+        }
+      }
+    },
+    "Alle nuværende spillere, spil og runder slettes og erstattes med indholdet fra denne backup.\n\nDenne handling kan ikke fortrydes." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "All current players, games, and rounds will be deleted and replaced with the content from this backup.\n\nThis action cannot be undone."
+          }
+        }
+      }
+    },
+    "Annuller" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cancel"
+          }
+        }
+      }
+    },
+    "Antal placeringer" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No of positions"
+          }
+        }
+      }
+    },
+    "Antal runder" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No of rounds"
+          }
+        }
+      }
+    },
+    "Antal spil" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No of games"
+          }
+        }
+      }
+    },
+    "Backup" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Backup"
+          }
+        }
+      }
+    },
+    "Backup dannelse" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Backup creation"
+          }
+        }
+      }
+    },
+    "Backup gendannet" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Backup restored"
+          }
+        }
+      }
+    },
+    "Backup importeret" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Backup imported"
+          }
+        }
+      }
+    },
+    "Backup kunne ikke importeres" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Backup could not be imported"
+          }
+        }
+      }
+    },
+    "Backup oprettet" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Backup created"
+          }
+        }
+      }
+    },
+    "Backup-filen indeholder dubletter blandt runder." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The backup file contains duplicates across rounds."
+          }
+        }
+      }
+    },
+    "Backup-filen indeholder dubletter blandt spil." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The backup file contains duplicate games."
+          }
+        }
+      }
+    },
+    "Backup-filen indeholder dubletter blandt spillere." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The backup file contains duplicates among players."
+          }
+        }
+      }
+    },
+    "Backup-filen indeholder et ugyldigt spillernummer: %lld." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The backup file contains an invalid player number: %lld."
+          }
+        }
+      }
+    },
+    "Backup-filen indeholder ingen data." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The backup file contains no data."
+          }
+        }
+      }
+    },
+    "Backup-version %lld understøttes ikke." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Backup version %lld is not supported."
+          }
+        }
+      }
+    },
+    "Backupen indeholder" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The backup contains"
+          }
+        }
+      }
+    },
+    "Backupfil" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Backup file"
+          }
+        }
+      }
+    },
+    "Backupfilen blev importeret og erstattede eksisterende data." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The backup file was imported and replaced existing data."
+          }
+        }
+      }
+    },
+    "Backupfilen er blevet flettet med dine eksisterende data." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The backup file has been merged with your existing data."
+          }
+        }
+      }
+    },
+    "Backupformat version %lld understøttes ikke." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Backup format version %lld is not supported."
+          }
+        }
+      }
+    },
+    "Bedste makkerpar" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Best duo"
+          }
+        }
+      }
+    },
+    "Bedste runde" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Best round"
+          }
+        }
+      }
+    },
+    "Bedste runde: %@, %lld point i runde %lld" : {
+      "localizations" : {
+        "da" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Bedste runde: %1$@, %2$lld point i runde %3$lld"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Best round: %1$@, %2$lld points in round %3$lld"
+          }
+        }
+      }
+    },
+    "Bestemmer hvor mange spillere der vises i top-lister og statistikker." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Determines how many players is shown in top-lists og statistics"
+          }
+        }
+      }
+    },
+    "Bordlægger" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Table layer"
+          }
+        }
+      }
+    },
+    "Dato og tidspunkt i denne kalenderinvitation." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Date and time in this calendar invitation."
+          }
+        }
+      }
+    },
+    "Del spilaften" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Share game night"
+          }
+        }
+      }
+    },
+    "Der findes endnu ingen lokal backup." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "There is no local backup yet."
+          }
+        }
+      }
+    },
+    "Din lokale backup er nu opdateret." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your local backup is now updated."
+          }
+        }
+      }
+    },
+    "Dine data er blevet gendannet fra den lokale backup." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your data has been restored from the local backup."
+          }
+        }
+      }
+    },
+    "Dine tidligere data er blevet erstattet med backupfilens indhold." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Your previous data has been replaced with the contents of the backup file."
+          }
+        }
+      }
+    },
+    "Du er ved at importere en backup.\n\nKontrollér oplysningerne nedenfor, og vælg derefter, hvordan den skal importeres." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You are about to import a backup.\n\nCheck the information below, and then choose how to import it."
+          }
+        }
+      }
+    },
+    "Du er ved at importere en PiratWhist-backup.\n\nOprettet:\n%@\n\nSpillere: %lld\nSpil: %lld\nRunder: %lld\n\nAlle eksisterende data bliver erstattet." : {
+      "localizations" : {
+        "da" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Du er ved at importere en PiratWhist-backup.\n\nOprettet:\n%1$@\n\nSpillere: %2$lld\nSpil: %3$lld\nRunder: %4$lld\n\nAlle eksisterende data bliver erstattet."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You are about to import a PiratWhist backup.\n\nCreated:\n%1$@\n\nPlayers: %2$lld\nGames: %3$lld\nRounds: %4$lld\n\nAll existing data will be replaced."
+          }
+        }
+      }
+    },
+    "Eksport mislykkedes" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Export failed"
+          }
+        }
+      }
+    },
+    "Eksporter backupfil" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Export backup file"
+          }
+        }
+      }
+    },
+    "Email" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Email"
+          }
+        }
+      }
+    },
+    "Erstat alle data" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Replace all data"
+          }
+        }
+      }
+    },
+    "Erstat alle data?" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Replace all data?"
+          }
+        }
+      }
+    },
+    "Færdig" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Done"
+          }
+        }
+      }
+    },
+    "Farve" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Color"
+          }
+        }
+      }
+    },
+    "Fejl eksport: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Export error: %@"
+          }
+        }
+      }
+    },
+    "Fejl import: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Import error: %@"
+          }
+        }
+      }
+    },
+    "Fejl rediger spiller: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Error editing player: %@"
+          }
+        }
+      }
+    },
+    "Fejl ved opret lokal backup: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Error creating local backup: %@"
+          }
+        }
+      }
+    },
+    "Filen er ikke en gyldig PiratWhist-backup." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The file is not a valid PiratWhist backup."
+          }
+        }
+      }
+    },
+    "Filen har ikke et gyldig PiratWhist-backup format." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The file does not have a valid PiratWhist backup format."
+          }
+        }
+      }
+    },
+    "Flest gange makker" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Most frequent partner"
+          }
+        }
+      }
+    },
+    "Flest gange melder" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Most often bidder"
+          }
+        }
+      }
+    },
+    "Flest sejre" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Most wins"
+          }
+        }
+      }
+    },
+    "Flet data" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Merge data"
+          }
+        }
+      }
+    },
+    "Flet med eksisterende data" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Merge with existing data"
+          }
+        }
+      }
+    },
+    "Følg systemet" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Follow the system"
+          }
+        }
+      }
+    },
+    "Forrige spil" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Previous game"
+          }
+        }
+      }
+    },
+    "Gem en backupfil i Filer, del den eller importér den på en anden enhed." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Save a backup file to Files, share it, or import it on another device."
+          }
+        }
+      }
+    },
+    "Gem kalenderaftale og opret næste spil" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Save appointment and create next game"
+          }
+        }
+      }
+    },
+    "Gem spillere" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Save players"
+          }
+        }
+      }
+    },
+    "Gendan lokal backup" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Restore local backup"
+          }
+        }
+      }
+    },
+    "Gendannelse mislykkedes" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Recovery failed"
+          }
+        }
+      }
+    },
+    "Gennemsnitlig placering" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Average ranking"
+          }
+        }
+      }
+    },
+    "Gns. runde score" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Avg. round score"
+          }
+        }
+      }
+    },
+    "Godkend" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Approve"
+          }
+        }
+      }
+    },
+    "Godkend sletning" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "\nApprove deletion"
+          }
+        }
+      }
+    },
+    "Grundpoint" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Basic points"
+          }
+        }
+      }
+    },
+    "Handlinger" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Actions"
+          }
+        }
+      }
+    },
+    "Hjerter" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hearts"
+          }
+        }
+      }
+    },
+    "Højeste" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Highest"
+          }
+        }
+      }
+    },
+    "Højeste runde score" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Highest round score"
+          }
+        }
+      }
+    },
+    "Højeste score total" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Highest total score"
+          }
+        }
+      }
+    },
+    "Hvordan vil du importere?" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "How do you want to import?"
+          }
+        }
+      }
+    },
+    "Import backup" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Import backups"
+          }
+        }
+      }
+    },
+    "Import mislykkedes" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Import failed"
+          }
+        }
+      }
+    },
+    "Importer backup" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Import backup"
+          }
+        }
+      }
+    },
+    "Importer backup?" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Import backup?"
+          }
+        }
+      }
+    },
+    "Importer backupfil" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Import backup file"
+          }
+        }
+      }
+    },
+    "Importerer backup..." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Importing backup..."
+          }
+        }
+      }
+    },
+    "Inaktiv" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inactive"
+          }
+        }
+      }
+    },
+    "Inaktive spillere" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inactive players"
+          }
+        }
+      }
+    },
+    "Inaktive spillere bevares i historikken, men kan skjules ved oprettelse af nye spil." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inactive players are retained in the history but can be hidden when creating new games."
+          }
+        }
+      }
+    },
+    "Indstillinger" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Settings"
+          }
+        }
+      }
+    },
+    "Ingen" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "None"
+          }
+        }
+      }
+    },
+    "Ingen af spillerne i spillet har en mailadresse." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "None of the players in the game have an email address."
+          }
+        }
+      }
+    },
+    "Ingen spil" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No games"
+          }
+        }
+      }
+    },
+    "Ingen statistik" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No statistics"
+          }
+        }
+      }
+    },
+    "Ingen valgt" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "None chosen"
+          }
+        }
+      }
+    },
+    "Joker" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Joker"
+          }
+        }
+      }
+    },
+    "Kære medspiller\n\nVedhæftet finder du PiratWhist-oplysninger fra vores spil.\n\nDu kan importere dem i PiratWhist-appen:\n\n1. Tryk på den vedhæftede fil.\n2. Vælg PiratWhist.\n3. Følg vejledningen i appen.\n4. Dine spil, runder og statistikker er nu opdaterede.\n\nGod fornøjelse!\n\nVenlig hilsen\nPiratWhist-teamet" : {
+      "comment" : "Mail body sent together with an exported PiratWhist backup",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dear fellow player,\n\nAttached you will find PiratWhist data from our game.\n\nYou can import it into the PiratWhist app:\n\n1. Tap the attached file.\n2. Select PiratWhist.\n3. Follow the instructions in the app.\n4. Your games, rounds, and statistics are now updated.\n\nEnjoy!\n\nBest regards,\nThe PiratWhist Team"
+          }
+        }
+      }
+    },
+    "Kamp rapport" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Match report"
+          }
+        }
+      }
+    },
+    "Kampens nøgletal" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Key match statistics"
+          }
+        }
+      }
+    },
+    "Kampens statistik" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Match statistics"
+          }
+        }
+      }
+    },
+    "Kamprapport" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gamereport"
+          }
+        }
+      }
+    },
+    "Klør" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clubs"
+          }
+        }
+      }
+    },
+    "Laveste" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lowest"
+          }
+        }
+      }
+    },
+    "Laveste runde score" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lowest round score"
+          }
+        }
+      }
+    },
+    "Laveste score total" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lowest total score"
+          }
+        }
+      }
+    },
+    "Lokal backup" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Local backup"
+          }
+        }
+      }
+    },
+    "Lokation" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Location"
+          }
+        }
+      }
+    },
+    "Luk" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Close"
+          }
+        }
+      }
+    },
+    "Lyst" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Light"
+          }
+        }
+      }
+    },
+    "Mail fejl" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Email error"
+          }
+        }
+      }
+    },
+    "Makker" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Partner"
+          }
+        }
+      }
+    },
+    "Makkerpar" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Couples"
+          }
+        }
+      }
+    },
+    "Melder" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Declarer"
+          }
+        }
+      }
+    },
+    "Melding" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bid"
+          }
+        }
+      }
+    },
+    "Mest spillede makkerpar" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Most played pairs"
+          }
+        }
+      }
+    },
+    "Mest stabil" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Most stable"
+          }
+        }
+      }
+    },
+    "Mørkt" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dark"
+          }
+        }
+      }
+    },
+    "Multiplikator" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Multiplier"
+          }
+        }
+      }
+    },
+    "Næste kamp" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Next match"
+          }
+        }
+      }
+    },
+    "Næste spil" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Next game"
+          }
+        }
+      }
+    },
+    "Næste spil:" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Next Game:"
+          }
+        }
+      }
+    },
+    "Navn" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Name"
+          }
+        }
+      }
+    },
+    "Nøgletal for alle spil" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Key figures for all games"
+          }
+        }
+      }
+    },
+    "Nøgletal for det valgte spil" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Key figures for the selected game"
+          }
+        }
+      }
+    },
+    "Ny spiller" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "New player"
+          }
+        }
+      }
+    },
+    "Opdater" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Update"
+          }
+        }
+      }
+    },
+    "Oplysninger" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Information"
+          }
+        }
+      }
+    },
+    "Oplysningerne om den lokale backup kunne ikke læses.\n\nKontrollér, at der findes en lokal backup, før du fortsætter." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The information about the local backup could not be read.\n\nVerify that a local backup exists before proceeding."
+          }
+        }
+      }
+    },
+    "Opret eller gendan en backup, som gemmes på denne enhed." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Create or restore a backup that is saved on this device."
+          }
+        }
+      }
+    },
+    "Opret lokal backup" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Create local backup"
+          }
+        }
+      }
+    },
+    "Overblik alle spil" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Overview of all games"
+          }
+        }
+      }
+    },
+    "Pas" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pass"
+          }
+        }
+      }
+    },
+    "Pirat Whist – Kamprapport" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pirate Whist – Match Report"
+          }
+        }
+      }
+    },
+    "PiratWhist" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "PirateWhist"
+          }
+        }
+      }
+    },
+    "Piratwhist - spil data" : {
+      "comment" : "Mail subject sent together with an exported PiratWhist backup",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pirate Whist – game data"
+          }
+        }
+      }
+    },
+    "PiratWhist-backup" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pirate Whist backup"
+          }
+        }
+      }
+    },
+    "Podie" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Podium"
+          }
+        }
+      }
+    },
+    "Point" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Point"
+          }
+        }
+      }
+    },
+    "point mellem 1. og 2. plads" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Points between 1. and 2. place"
+          }
+        }
+      }
+    },
+    "Pointudvikling" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Point development"
+          }
+        }
+      }
+    },
+    "Pointudvikling over alle spil" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Point development across all games"
+          }
+        }
+      }
+    },
+    "Rediger spiller" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Edit player"
+          }
+        }
+      }
+    },
+    "Redigér spillere" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Edit players"
+          }
+        }
+      }
+    },
+    "Registrering" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Registration"
+          }
+        }
+      }
+    },
+    "Rekorder" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Records"
+          }
+        }
+      }
+    },
+    "Ren Sol" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pure Sun"
+          }
+        }
+      }
+    },
+    "Resultat" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Result"
+          }
+        }
+      }
+    },
+    "Ruder" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diamonds"
+          }
+        }
+      }
+    },
+    "Runde" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Round"
+          }
+        }
+      }
+    },
+    "Runde %lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Round %lld"
+          }
+        }
+      }
+    },
+    "Runde %lld bliver slettet permanent." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Round %lld will be deleted permanently"
+          }
+        }
+      }
+    },
+    "Runde %lld har en ugyldig melding: %lld." : {
+      "localizations" : {
+        "da" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Runde %1$lld har en ugyldig melding: %2$lld."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Round %1$lld has an invalid message: %2$lld."
+          }
+        }
+      }
+    },
+    "Runde %lld henviser til et spil, der ikke findes i backup-filen." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Round %lld refers to a game that does not exist in the backup file."
+          }
+        }
+      }
+    },
+    "Runden bliver slettet permanent." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The round will be deleted permanently"
+          }
+        }
+      }
+    },
+    "Rundens point" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Points for the round"
+          }
+        }
+      }
+    },
+    "Runder" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rounds"
+          }
+        }
+      }
+    },
+    "Sejrsmargin: %lld point" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Winning margin: %lld points"
+          }
+        }
+      }
+    },
+    "Slet" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete"
+          }
+        }
+      }
+    },
+    "Slet runde" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete round"
+          }
+        }
+      }
+    },
+    "Slet runde?" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete round?"
+          }
+        }
+      }
+    },
+    "Slet spil" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete game"
+          }
+        }
+      }
+    },
+    "Slet spil?" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Delete game?"
+          }
+        }
+      }
+    },
+    "Sletter alle nuværende spillere, spil og runder og erstatter dem med denne backup." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Deletes all current players, games, and rounds and replaces them with this backup."
+          }
+        }
+      }
+    },
+    "Sol" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sun"
+          }
+        }
+      }
+    },
+    "Spar" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spades"
+          }
+        }
+      }
+    },
+    "Spil" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Game"
+          }
+        }
+      }
+    },
+    "Spil detaljer" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Game details"
+          }
+        }
+      }
+    },
+    "Spiller" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Player"
+          }
+        }
+      }
+    },
+    "Spillere" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Players"
+          }
+        }
+      }
+    },
+    "Spillet fra %@ og alle dets runder bliver slettet permanent." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Game from %@ and all of its rounds will be deleted permanently"
+          }
+        }
+      }
+    },
+    "Spillet og alle dets runder bliver slettet permanent." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The game and all rounds will be deleted permanently"
+          }
+        }
+      }
+    },
+    "Starttid for nyt spil" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "New game start time"
+          }
+        }
+      }
+    },
+    "Statistik" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Statistics"
+          }
+        }
+      }
+    },
+    "Status seneste backup" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Status of latest backup"
+          }
+        }
+      }
+    },
+    "Stik" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ticks"
+          }
+        }
+      }
+    },
+    "Størst udsving" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Largest fluctuations"
+          }
+        }
+      }
+    },
+    "Største sejrsmargin" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Largest margin of victory"
+          }
+        }
+      }
+    },
+    "Super Bordlægger" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Super Table Layer"
+          }
+        }
+      }
+    },
+    "SwiftData save fejlede: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "SwiftData save failed: %@"
+          }
+        }
+      }
+    },
+    "Symbol" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Symbol"
+          }
+        }
+      }
+    },
+    "Tætteste sejr" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Closest win"
+          }
+        }
+      }
+    },
+    "Tak for kampen! 🏴‍☠️\nVil du dele aftenens resultat med de øvrige spillere?" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thanks for the game! 🏴‍☠️\nWould you like to share tonight's result with the other players?"
+          }
+        }
+      }
+    },
+    "Telefon" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Phone"
+          }
+        }
+      }
+    },
+    "Tidspunkt" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Time"
+          }
+        }
+      }
+    },
+    "Tilføjer kun spillere, spil og runder, som ikke allerede findes. Dine nuværende data bevares." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Only adds players, games, and rounds that do not already exist. Your current data is preserved."
+          }
+        }
+      }
+    },
+    "Udseende" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Appearance"
+          }
+        }
+      }
+    },
+    "Ukendt" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unknown"
+          }
+        }
+      }
+    },
+    "Vælg spiller" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Select player"
+          }
+        }
+      }
+    },
+    "Værste makkerpar" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Worst couple"
+          }
+        }
+      }
+    },
+    "Værste runde" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Worst round"
+          }
+        }
+      }
+    },
+    "Værste runde: %@, %lld point i runde %lld" : {
+      "localizations" : {
+        "da" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Værste runde: %1$@, %2$lld point i runde %3$lld"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Worst round: %1$@, %2$lld points in round %3$lld"
+          }
+        }
+      }
+    },
+    "Vært" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Host"
+          }
+        }
+      }
+    },
+    "Vært: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Host: %@"
+          }
+        }
+      }
+    },
+    "Valgt spil" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Selected game"
+          }
+        }
+      }
+    },
+    "Varighed: %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Duration: %@"
+          }
+        }
+      }
+    },
+    "Vil du dele aftenens spil med deltagerne?" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Would you like to share the evening's game with the participants?"
+          }
+        }
+      }
+    },
+    "Vinder" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Winner"
+          }
+        }
+      }
+    },
+    "Vinder %@ – %lld point" : {
+      "localizations" : {
+        "da" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Vinder %1$@ – %2$lld point"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Winner %1$@ – %2$lld points"
+          }
+        }
+      }
+    },
+    "Vip " : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Flip"
+          }
+        }
+      }
+    },
+    "Vis runder" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Show rounds"
+          }
+        }
+      }
+    },
+    "Vis splash ved opstart" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Show splash screen on start"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.1"
+}

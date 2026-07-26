@@ -18,17 +18,17 @@ enum Bid: Int, CaseIterable, Identifiable {
 
     var title: String {
         switch self {
-        case .seven: "7 stik"
-        case .eight: "8 stik"
-        case .nine: "9 stik"
-        case .ten: "10 stik"
-        case .eleven: "11 stik"
-        case .twelve: "12 stik"
-        case .thirteen: "13 stik"
-        case .sol: "Sol"
-        case .pureSol: "Ren Sol"
-        case .table: "Bordlægger"
-        case .superTable: "Super Bordlægger"
+        case .seven: String(localized: "7 stik")
+        case .eight: String(localized: "8 stik")
+        case .nine: String(localized: "9 stik")
+        case .ten: String(localized: "10 stik")
+        case .eleven: String(localized: "11 stik")
+        case .twelve: String(localized: "12 stik")
+        case .thirteen: String(localized: "13 stik")
+        case .sol: String(localized: "Sol")
+        case .pureSol: String(localized: "Ren Sol")
+        case .table: String(localized: "Bordlægger")
+        case .superTable: String(localized: "Super Bordlægger")
         }
     }
 

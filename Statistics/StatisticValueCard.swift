@@ -36,7 +36,7 @@ struct StatisticValueCard<Content: View>: View {
         }
 
         StatisticValueCard(title: "Vinder") {
-            Label("Can", systemImage: "trophy.fill")
+            Label("Cab", systemImage: "trophy.fill")
                 .font(.title2.bold())
         }
     }

@@ -5,15 +5,8 @@ import EventKitUI
 struct EventEditView: UIViewControllerRepresentable {
     let eventStore: EKEventStore
     let event: EKEvent
-
-    @Environment(\.dismiss) private var dismiss
-
-    func makeCoordinator() -> Coordinator {
-        Coordinator {
-            dismiss()
-        }
-    }
-
+    var onComplete: (EKEventEditViewAction) -> Void = { _ in }
+    
     func makeUIViewController(context: Context) -> EKEventEditViewController {
         let controller = EKEventEditViewController()
         controller.eventStore = eventStore
@@ -21,26 +14,30 @@ struct EventEditView: UIViewControllerRepresentable {
         controller.editViewDelegate = context.coordinator
         return controller
     }
-
+    
     func updateUIViewController(
         _ uiViewController: EKEventEditViewController,
         context: Context
     ) {}
-
+    
+    func makeCoordinator() -> Coordinator {
+        Coordinator(onComplete: onComplete)
+    }
+    
+    @MainActor
     final class Coordinator: NSObject, EKEventEditViewDelegate {
-        private let onDismiss: @MainActor @Sendable () -> Void
-
-        init(onDismiss: @escaping @MainActor @Sendable () -> Void) {
-            self.onDismiss = onDismiss
+        let onComplete: (EKEventEditViewAction) -> Void
+        
+        init(onComplete: @escaping (EKEventEditViewAction) -> Void) {
+            self.onComplete = onComplete
         }
-        func eventEditViewController(
+        
+        nonisolated func eventEditViewController(
             _ controller: EKEventEditViewController,
             didCompleteWith action: EKEventEditViewAction
         ) {
-            let onDismiss = self.onDismiss
-
             Task { @MainActor in
-                onDismiss()
+                self.onComplete(action)
             }
         }
     }

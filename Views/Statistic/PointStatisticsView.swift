@@ -1,31 +1,33 @@
 import SwiftUI
 
 struct PointStatisticsView: View {
+    @ObservedObject private var settings = AppSettings.shared
     let games: [Game]
 
     var body: some View {
         Section("Point") {
-            StatisticValueCard(title: "Højeste runde-score") {
+            StatisticValueCard(title: String(localized: "Højeste runde score")) {
                 roundScoreList(
-                    GameStatisticsEngine.bestRoundScores(in: games).prefix(3)
+                    GameStatisticsEngine.bestRoundScores(in: games).prefix(settings.statisticsTopCount)
                 )
             }
 
-            StatisticValueCard(title: "Laveste runde-score") {
+            StatisticValueCard(title: String(localized: "Laveste runde score")) {
                 roundScoreList(
-                    GameStatisticsEngine.worstRoundScores(in: games).prefix(3)
+                    GameStatisticsEngine.worstRoundScores(in: games).prefix(settings.statisticsTopCount)
                 )
             }
 
-            StatisticValueCard(title: "Gns. runde-score") {
+            StatisticValueCard(title: String(localized: "Gns. runde score")) {
                 VStack(alignment: .leading, spacing: 12) {
                     ForEach(
-                        Array(GameStatisticsEngine.averageRoundScores(in: games).prefix(3).enumerated()),
+                        Array(GameStatisticsEngine.averageRoundScores(in: games).prefix(settings.statisticsTopCount).enumerated()),
                         id: \.element.id
                     ) { index, player in
-                        HStack {
-                            Text(medal(for: index + 1))
+                        HStack(spacing: 12) {
+                            Image(systemName: leaderboardIcon(for: index + 1))
                                 .font(.title3)
+                                .foregroundStyle(leaderboardColor(for: index))
                                 .frame(width: 28)
 
                             Text(player.name)
@@ -34,20 +36,21 @@ struct PointStatisticsView: View {
 
                             Text(player.averageScore.formatted(.number.precision(.fractionLength(1))))
                                 .fontWeight(.semibold)
+                                .monospacedDigit()
                         }
                     }
                 }
             }
-
-            StatisticValueCard(title: "Mest stabil") {
+            
+            StatisticValueCard(title: String(localized: "Mest stabil")) {
                 volatilityList(
-                    GameStatisticsEngine.scoreStability(in: games).prefix(3)
+                    GameStatisticsEngine.scoreStability(in: games).prefix(settings.statisticsTopCount)
                 )
             }
 
-            StatisticValueCard(title: "Størst udsving") {
+            StatisticValueCard(title: String(localized: "Størst udsving")) {
                 volatilityList(
-                    GameStatisticsEngine.scoreVolatility(in: games).prefix(3)
+                    GameStatisticsEngine.scoreVolatility(in: games).prefix(settings.statisticsTopCount)
                 )
             }
         }
@@ -58,9 +61,10 @@ struct PointStatisticsView: View {
     ) -> some View where Score: RoundScoreProviding {
         VStack(alignment: .leading, spacing: 12) {
             ForEach(Array(scores.enumerated()), id: \.element.id) { index, score in
-                HStack {
-                    Text(medal(for: index + 1))
+                HStack(spacing: 12) {
+                    Image(systemName: leaderboardIcon(for: index + 1))
                         .font(.title3)
+                        .foregroundStyle(leaderboardColor(for: index))
                         .frame(width: 28)
 
                     VStack(alignment: .leading, spacing: 2) {
@@ -75,6 +79,7 @@ struct PointStatisticsView: View {
 
                     Text("\(score.score)")
                         .fontWeight(.semibold)
+                        .monospacedDigit()
                 }
             }
         }
@@ -85,9 +90,10 @@ struct PointStatisticsView: View {
     ) -> some View where Score: PlayerVolatilityProviding {
         VStack(alignment: .leading, spacing: 12) {
             ForEach(Array(scores.enumerated()), id: \.element.id) { index, score in
-                HStack {
-                    Text(medal(for: index + 1))
+                HStack(spacing: 12) {
+                    Image(systemName: leaderboardIcon(for: index + 1))
                         .font(.title3)
+                        .foregroundStyle(leaderboardColor(for: index))
                         .frame(width: 28)
 
                     Text(score.name)
@@ -96,8 +102,24 @@ struct PointStatisticsView: View {
 
                     Text("\(score.volatility)")
                         .fontWeight(.semibold)
+                        .monospacedDigit()
                 }
             }
         }
     }
+}
+
+private struct PointStatisticsPreviewWrapper: View {
+    var body: some View {
+        List {
+            PointStatisticsView(
+                games: PreviewData.games
+            )
+        }
+        .modelContainer(PreviewData.container)
+    }
+}
+
+#Preview {
+    PointStatisticsPreviewWrapper()
 }

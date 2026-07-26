@@ -1,43 +1,54 @@
 import SwiftData
 import SwiftUI
 
+enum AppAppearance: String, CaseIterable, Identifiable {
+    case system
+    case light
+    case dark
+
+    var id: Self { self }
+
+    var colorScheme: ColorScheme? {
+        switch self {
+        case .system:
+            return nil
+        case .light:
+            return .light
+        case .dark:
+            return .dark
+        }
+    }
+}
+
 @main
 struct PiratWhistApp: App {
-    let container: ModelContainer = {
-        let schema = Schema([
+    @StateObject private var coordinator = AppCoordinator()
+    @StateObject private var backupImportManager = BackupImportManager()
+    @State private var showSplash = true
+    @AppStorage("appAppearance")
+    private var appAppearance: AppAppearance = .system
+    
+    var body: some Scene {
+        WindowGroup {
+            AppCoordinatorView(coordinator: coordinator)
+                .environmentObject(backupImportManager)
+            .preferredColorScheme(appAppearance.colorScheme)
+        }
+        .modelContainer(for: [
             Game.self,
             Round.self,
             Player.self
         ])
-
-        let config = ModelConfiguration(
-            "PiratWhist",
-            schema: schema
-        )
-
-        do {
-            return try ModelContainer(
-                for: schema,
-                configurations: [config]
-            )
-        } catch {
-            fatalError("Could not initialize ModelContainer: \(error)")
-        }
-    }()
-
-    var body: some Scene {
-        WindowGroup {
-            ContentView()
-        }
-        .modelContainer(container)
     }
 }
 
 #Preview {
-    ContentView()
+    AppCoordinatorView(coordinator: AppCoordinator())
+        .environmentObject(BackupImportManager())
         .modelContainer(for: [
             Game.self,
             Round.self,
             Player.self
         ], inMemory: true)
 }
+

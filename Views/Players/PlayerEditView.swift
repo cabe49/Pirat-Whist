@@ -7,11 +7,15 @@ struct PlayerEditView: View {
 
     let player: Player?
 
+    @FocusState private var isFocused
     @State private var name: String
     @State private var email: String
     @State private var phone: String
+    @State private var address: String
     @State private var isActive: Bool
     @State private var selectedColor: PlayerColor
+    @State private var selectedSymbol: PlayerSymbol
+    @State private var resultSheet: ResultSheetState?
 
     init(player: Player?) {
         self.player = player
@@ -19,8 +23,10 @@ struct PlayerEditView: View {
         _name = State(initialValue: player?.name ?? "")
         _email = State(initialValue: player?.email ?? "")
         _phone = State(initialValue: player?.phone ?? "")
+        _address = State(initialValue: player?.address ?? "")
         _isActive = State(initialValue: player?.isActive ?? true)
         _selectedColor = State(initialValue: player?.playerColor ?? .blue)
+        _selectedSymbol = State(initialValue: player?.playerSymbol ?? .spade)
     }
 
     private var isNewPlayer: Bool {
@@ -35,6 +41,7 @@ struct PlayerEditView: View {
         Form {
             Section("Spiller") {
                 TextField("Navn", text: $name)
+                    .focused($isFocused)
 
                 TextField("Email", text: $email)
                     .keyboardType(.emailAddress)
@@ -43,12 +50,21 @@ struct PlayerEditView: View {
 
                 TextField("Telefon", text: $phone)
                     .keyboardType(.phonePad)
+                TextField("Adresse", text: $address, axis: .vertical)
+                    .lineLimit(2...3)
             }
+            .onAppear {
+                        isFocused = true
+                    }
 
             Section("Farve") {
                 PlayerColorPicker(selectedColor: $selectedColor)
             }
 
+            Section("Symbol") {
+                PlayerSymbolPicker(selectedSymbol: $selectedSymbol)
+            }
+            
             if !isNewPlayer {
                 Section {
                     Toggle("Aktiv spiller", isOn: $isActive)
@@ -61,22 +77,22 @@ struct PlayerEditView: View {
         .toolbar {
             ToolbarItem(placement: .topBarLeading) {
                 ToolbarIconButton(
-                    systemImage: "xmark",
+                    systemImage: "person.fill.xmark",
                     accessibilityLabel: "Annuller"
                 ) {
                     dismiss()
                 }
             }
-
-                ToolbarItem(placement: .topBarTrailing) {
-                    ToolbarIconButton(
-                        systemImage: "person.checkmark.and.xmark",
-                        accessibilityLabel: "Gem"
-                    ) {
-                        save()
-                    }
-                    .disabled(!canSave)
+            ToolbarItem(placement: .topBarTrailing) {
+                ToolbarIconButton(
+                    systemImage: "person.fill.checkmark",
+                    accessibilityLabel: "Gem"
+                ) {
+                    save()
+                }
+                .disabled(!canSave)
             }
+            LogoToolbarItem()
         }
     }
 
@@ -87,28 +103,33 @@ struct PlayerEditView: View {
                     player,
                     name: name,
                     email: email,
-                    phone: phone
+                    phone: phone,
+                    address: address
                 )
-
-                player.isActive = isActive
                 player.playerColor = selectedColor
+                player.playerSymbol = selectedSymbol
+                player.isActive = isActive
                 player.updatedAt = .now
             } else {
                 let newPlayer = Player(
                     name: name,
                     email: email,
-                    phone: phone
+                    phone: phone,
+                    address: address
                 )
 
                 newPlayer.playerColor = selectedColor
-
+                newPlayer.playerSymbol = selectedSymbol
                 modelContext.insert(newPlayer)
             }
 
             try modelContext.save()
             dismiss()
         } catch {
-            print("Kunne ikke gemme spiller:", error)
+            resultSheet = .error(
+                title: String(localized: "Rediger spiller"),
+                message: String(localized: "Fejl rediger spiller: \(error.localizedDescription)")
+            )
         }
     }
 }
@@ -177,4 +198,63 @@ private struct PlayerColorButton: View {
                 .foregroundStyle(.white)
         }
     }
+}
+
+private struct PlayerSymbolPicker: View {
+    @Binding var selectedSymbol: PlayerSymbol
+
+    private let columns = [
+        GridItem(.adaptive(minimum: 44), spacing: 12)
+    ]
+
+    var body: some View {
+        LazyVGrid(columns: columns, spacing: 12) {
+            ForEach(PlayerSymbol.allCases, id: \.self) { symbol in
+                PlayerSymbolButton(
+                    symbol: symbol,
+                    isSelected: selectedSymbol == symbol
+                ) {
+                    selectedSymbol = symbol
+                }
+            }
+        }
+        .padding(.vertical, 6)
+    }
+}
+
+private struct PlayerSymbolButton: View {
+    let symbol: PlayerSymbol
+    let isSelected: Bool
+    let action: () -> Void
+
+    private var backgroundColor: Color {
+        isSelected ? .secondary.opacity(0.2) : .clear
+    }
+
+    private var strokeColor: Color {
+        isSelected ? .primary : .clear
+    }
+
+    var body: some View {
+        Button(action: action) {
+            Text(symbol.displayValue)
+                .font(.title2)
+                .frame(width: 40, height: 40)
+                .background(
+                    Circle().fill(backgroundColor)
+                )
+                .overlay(
+                    Circle().stroke(strokeColor, lineWidth: 2)
+                )
+        }
+        .buttonStyle(.plain)
+        .accessibilityLabel(symbol.name)
+    }
+}
+
+#Preview("Rediger spiller") {
+    NavigationStack {
+        PlayerEditView(player: PreviewData.player)
+    }
+    .modelContainer(PreviewData.container)
 }

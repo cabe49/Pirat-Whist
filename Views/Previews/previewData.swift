@@ -3,6 +3,16 @@ import SwiftData
 @MainActor
 enum PreviewData {
 
+    static let player = Player(
+        name: "Hubert",
+        email: "piratwhist@gmail.com",
+        phone: "12 34 56 78",
+        address: "Spillekortvej 117\n9000 Ålborg\nDanmark",
+        colorRawValue: 0,
+        symbol: "♠",
+        isActive: true
+    )
+    
     static let game1 = makeGame(names: ["Anders", "Bent", "Carsten", "Dennis", "Erik"], results: [125, 80, -35, 10, -180])
 
     static let game2 = makeGame(names: ["Anna", "Birgit", "Claus", "Dorte", "Emil"], results: [20, -10, 5, -5, -10])
@@ -14,7 +24,7 @@ enum PreviewData {
         declarer: 1,
         partner: 2,
         bid: .nine,
-        DeclarerAlone: false,
+        declarerAlone: false,
         trumpDoubled: false,
         flipCount: 0,
         tricks: 9
@@ -24,7 +34,7 @@ enum PreviewData {
         declarer: 3,
         partner: 5,
         bid: .sol,
-        DeclarerAlone: false,
+        declarerAlone: false,
         trumpDoubled: true,
         flipCount: 2,
         tricks: 11
@@ -35,9 +45,10 @@ enum PreviewData {
             let container = try ModelContainer(
                 for: Game.self,
                 Round.self,
+                Player.self,
                 configurations: ModelConfiguration(isStoredInMemoryOnly: true)
             )
-
+            
             let round1 = makeRound(
                 number: 1,
                 declarer: 1,
@@ -69,6 +80,10 @@ enum PreviewData {
                 container.mainContext.insert($0)
             }
 
+            container.mainContext.insert(player)
+            
+            try container.mainContext.save()
+            
             return container
         } catch {
             fatalError("Kunne ikke oprette previewContainer: \(error)")
@@ -79,12 +94,7 @@ enum PreviewData {
         names: [String],
         results: [Int] = [0, 0, 0, 0, 0]
     ) -> Game {
-        let game = Game(playerNames: names)
-        game.result1 = results[safe: 0] ?? 0
-        game.result2 = results[safe: 1] ?? 0
-        game.result3 = results[safe: 2] ?? 0
-        game.result4 = results[safe: 3] ?? 0
-        game.result5 = results[safe: 4] ?? 0
+        let game = Game()
         return game
     }
 
@@ -105,7 +115,7 @@ enum PreviewData {
             declarer: declarer,
             partner: partner,
             bid: bid,
-            DeclarerAlone: declarerAlone,
+            declarerAlone: declarerAlone,
             trumpDoubled: trumpDoubled,
             flipCount: flipCount,
             tricks: tricks,

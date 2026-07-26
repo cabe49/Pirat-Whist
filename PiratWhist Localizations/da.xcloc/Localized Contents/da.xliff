@@ -1,0 +1,527 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="1.2" xsi:schemaLocation="urn:oasis:names:tc:xliff:document:1.2 http://docs.oasis-open.org/xliff/v1.2/os/xliff-core-1.2-strict.xsd">
+  <file original="Resources/Localizable.xcstrings" source-language="da" target-language="da" datatype="plaintext">
+    <header>
+      <tool tool-id="com.apple.dt.xcode" tool-name="Xcode" tool-version="26.3" build-num="17C529"/>
+    </header>
+    <body>
+      <trans-unit id="%@ + %@" xml:space="preserve">
+        <source>%1$@ + %2$@</source>
+        <target state="new">%1$@ + %2$@</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="%lld" xml:space="preserve">
+        <source>%lld</source>
+        <target state="new">%lld</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="%lld point" xml:space="preserve">
+        <source>%lld point</source>
+        <target state="new">%lld point</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="%lld runder" xml:space="preserve">
+        <source>%lld runder</source>
+        <target state="new">%lld runder</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="%lld stik" xml:space="preserve">
+        <source>%lld stik</source>
+        <target state="new">%lld stik</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Adresse" xml:space="preserve">
+        <source>Adresse</source>
+        <target state="new">Adresse</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Aktiv spiller" xml:space="preserve">
+        <source>Aktiv spiller</source>
+        <target state="new">Aktiv spiller</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Aktive spillere" xml:space="preserve">
+        <source>Aktive spillere</source>
+        <target state="new">Aktive spillere</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Alene" xml:space="preserve">
+        <source>Alene</source>
+        <target state="new">Alene</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Annuller" xml:space="preserve">
+        <source>Annuller</source>
+        <target state="new">Annuller</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Antal spil" xml:space="preserve">
+        <source>Antal spil</source>
+        <target state="new">Antal spil</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Backup" xml:space="preserve">
+        <source>Backup</source>
+        <target state="new">Backup</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Database" xml:space="preserve">
+        <source>Database</source>
+        <target state="new">Database</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Den nuværende database bliver erstattet af backup’en." xml:space="preserve">
+        <source>Den nuværende database bliver erstattet af backup’en.</source>
+        <target state="new">Den nuværende database bliver erstattet af backup’en.</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Den nuværende database bliver erstattet af den importerede backup." xml:space="preserve">
+        <source>Den nuværende database bliver erstattet af den importerede backup.</source>
+        <target state="new">Den nuværende database bliver erstattet af den importerede backup.</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Detaljer om valgt spil" xml:space="preserve">
+        <source>Detaljer om valgt spil</source>
+        <target state="new">Detaljer om valgt spil</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Eksporter backup" xml:space="preserve">
+        <source>Eksporter backup</source>
+        <target state="new">Eksporter backup</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Email" xml:space="preserve">
+        <source>Email</source>
+        <target state="new">Email</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Farve" xml:space="preserve">
+        <source>Farve</source>
+        <target state="new">Farve</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Forrige spil" xml:space="preserve">
+        <source>Forrige spil</source>
+        <target state="new">Forrige spil</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Gem kalenderaftale og opret næste spil" xml:space="preserve">
+        <source>Gem kalenderaftale og opret næste spil</source>
+        <target state="new">Gem kalenderaftale og opret næste spil</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Gem spillere" xml:space="preserve">
+        <source>Gem spillere</source>
+        <target state="new">Gem spillere</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Gendan" xml:space="preserve">
+        <source>Gendan</source>
+        <target state="new">Gendan</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Gendan backup" xml:space="preserve">
+        <source>Gendan backup</source>
+        <target state="new">Gendan backup</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Gendan backup?" xml:space="preserve">
+        <source>Gendan backup?</source>
+        <target state="new">Gendan backup?</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Gendan lokal backup" xml:space="preserve">
+        <source>Gendan lokal backup</source>
+        <target state="new">Gendan lokal backup</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Gendanner database..." xml:space="preserve">
+        <source>Gendanner database...</source>
+        <target state="new">Gendanner database...</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Godkend" xml:space="preserve">
+        <source>Godkend</source>
+        <target state="new">Godkend</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Grundpoint" xml:space="preserve">
+        <source>Grundpoint</source>
+        <target state="new">Grundpoint</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Handlinger" xml:space="preserve">
+        <source>Handlinger</source>
+        <target state="new">Handlinger</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Importer backup" xml:space="preserve">
+        <source>Importer backup</source>
+        <target state="new">Importer backup</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Importer backup?" xml:space="preserve">
+        <source>Importer backup?</source>
+        <target state="new">Importer backup?</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Importer og gendan" xml:space="preserve">
+        <source>Importer og gendan</source>
+        <target state="new">Importer og gendan</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Inaktiv" xml:space="preserve">
+        <source>Inaktiv</source>
+        <target state="new">Inaktiv</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Inaktive spillere" xml:space="preserve">
+        <source>Inaktive spillere</source>
+        <target state="new">Inaktive spillere</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Inaktive spillere bevares i historikken, men kan skjules ved oprettelse af nye spil." xml:space="preserve">
+        <source>Inaktive spillere bevares i historikken, men kan skjules ved oprettelse af nye spil.</source>
+        <target state="new">Inaktive spillere bevares i historikken, men kan skjules ved oprettelse af nye spil.</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Indlæser database..." xml:space="preserve">
+        <source>Indlæser database...</source>
+        <target state="new">Indlæser database...</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Ingen" xml:space="preserve">
+        <source>Ingen</source>
+        <target state="new">Ingen</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Ingen valgt" xml:space="preserve">
+        <source>Ingen valgt</source>
+        <target state="new">Ingen valgt</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Kalenderfejl" xml:space="preserve">
+        <source>Kalenderfejl</source>
+        <target state="new">Kalenderfejl</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Kamp rapport" xml:space="preserve">
+        <source>Kamp rapport</source>
+        <target state="new">Kamp rapport</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Kampens nøgletal" xml:space="preserve">
+        <source>Kampens nøgletal</source>
+        <target state="new">Kampens nøgletal</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Kampens statistik" xml:space="preserve">
+        <source>Kampens statistik</source>
+        <target state="new">Kampens statistik</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Kamprapport" xml:space="preserve">
+        <source>Kamprapport</source>
+        <target state="new">Kamprapport</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Klør" xml:space="preserve">
+        <source>Klør</source>
+        <target state="new">Klør</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Lokation" xml:space="preserve">
+        <source>Lokation</source>
+        <target state="new">Lokation</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Luk" xml:space="preserve">
+        <source>Luk</source>
+        <target state="new">Luk</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Makker" xml:space="preserve">
+        <source>Makker</source>
+        <target state="new">Makker</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Makkerpar" xml:space="preserve">
+        <source>Makkerpar</source>
+        <target state="new">Makkerpar</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Melder" xml:space="preserve">
+        <source>Melder</source>
+        <target state="new">Melder</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Melding" xml:space="preserve">
+        <source>Melding</source>
+        <target state="new">Melding</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Multiplikator" xml:space="preserve">
+        <source>Multiplikator</source>
+        <target state="new">Multiplikator</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Navn" xml:space="preserve">
+        <source>Navn</source>
+        <target state="new">Navn</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Ny runde" xml:space="preserve">
+        <source>Ny runde</source>
+        <target state="new">Ny runde</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Ny spiller" xml:space="preserve">
+        <source>Ny spiller</source>
+        <target state="new">Ny spiller</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Næste spil" xml:space="preserve">
+        <source>Næste spil</source>
+        <target state="new">Næste spil</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Næste søslag" xml:space="preserve">
+        <source>Næste søslag</source>
+        <target state="new">Næste søslag</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="OK" xml:space="preserve">
+        <source>OK</source>
+        <target state="new">OK</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Opdater" xml:space="preserve">
+        <source>Opdater</source>
+        <target state="new">Opdater</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Opret lokal backup" xml:space="preserve">
+        <source>Opret lokal backup</source>
+        <target state="new">Opret lokal backup</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Overblik" xml:space="preserve">
+        <source>Overblik</source>
+        <target state="new">Overblik</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Podie" xml:space="preserve">
+        <source>Podie</source>
+        <target state="new">Podie</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Point" xml:space="preserve">
+        <source>Point</source>
+        <target state="new">Point</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Point beregning" xml:space="preserve">
+        <source>Point beregning</source>
+        <target state="new">Point beregning</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Pointudvikling" xml:space="preserve">
+        <source>Pointudvikling</source>
+        <target state="new">Pointudvikling</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Pointudvikling over alle spil" xml:space="preserve">
+        <source>Pointudvikling over alle spil</source>
+        <target state="new">Pointudvikling over alle spil</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Rediger spiller" xml:space="preserve">
+        <source>Rediger spiller</source>
+        <target state="new">Rediger spiller</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Redigér spillere" xml:space="preserve">
+        <source>Redigér spillere</source>
+        <target state="new">Redigér spillere</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Registrering" xml:space="preserve">
+        <source>Registrering</source>
+        <target state="new">Registrering</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Rekorder" xml:space="preserve">
+        <source>Rekorder</source>
+        <target state="new">Rekorder</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Ret runde %lld" xml:space="preserve">
+        <source>Ret runde %lld</source>
+        <target state="new">Ret runde %lld</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Runde" xml:space="preserve">
+        <source>Runde</source>
+        <target state="new">Runde</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Runde %lld" xml:space="preserve">
+        <source>Runde %lld</source>
+        <target state="new">Runde %lld</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Runder" xml:space="preserve">
+        <source>Runder</source>
+        <target state="new">Runder</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Se resultat, placeringer og opret næste spil" xml:space="preserve">
+        <source>Se resultat, placeringer og opret næste spil</source>
+        <target state="new">Se resultat, placeringer og opret næste spil</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Slet" xml:space="preserve">
+        <source>Slet</source>
+        <target state="new">Slet</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Slet spil" xml:space="preserve">
+        <source>Slet spil</source>
+        <target state="new">Slet spil</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Spil" xml:space="preserve">
+        <source>Spil</source>
+        <target state="new">Spil</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Spil detaljer" xml:space="preserve">
+        <source>Spil detaljer</source>
+        <target state="new">Spil detaljer</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Spiller" xml:space="preserve">
+        <source>Spiller</source>
+        <target state="new">Spiller</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Spillere" xml:space="preserve">
+        <source>Spillere</source>
+        <target state="new">Spillere</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Statistik" xml:space="preserve">
+        <source>Statistik</source>
+        <target state="new">Statistik</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Stik" xml:space="preserve">
+        <source>Stik</source>
+        <target state="new">Stik</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Symbol" xml:space="preserve">
+        <source>Symbol</source>
+        <target state="new">Symbol</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Telefon" xml:space="preserve">
+        <source>Telefon</source>
+        <target state="new">Telefon</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Tidspunkt" xml:space="preserve">
+        <source>Tidspunkt</source>
+        <target state="new">Tidspunkt</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Valgt spil" xml:space="preserve">
+        <source>Valgt spil</source>
+        <target state="new">Valgt spil</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Vinder" xml:space="preserve">
+        <source>Vinder</source>
+        <target state="new">Vinder</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Vip" xml:space="preserve">
+        <source>Vip</source>
+        <target state="new">Vip</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Vis runder" xml:space="preserve">
+        <source>Vis runder</source>
+        <target state="new">Vis runder</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Vælg spiller" xml:space="preserve">
+        <source>Vælg spiller</source>
+        <target state="new">Vælg spiller</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Vært" xml:space="preserve">
+        <source>Vært</source>
+        <target state="new">Vært</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="Vært: %@" xml:space="preserve">
+        <source>Vært: %@</source>
+        <target state="new">Vært: %@</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="point mellem 1. og 2. plads" xml:space="preserve">
+        <source>point mellem 1. og 2. plads</source>
+        <target state="new">point mellem 1. og 2. plads</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="🏴‍☠️ Pirat Whist" xml:space="preserve">
+        <source>🏴‍☠️ Pirat Whist</source>
+        <target state="new">🏴‍☠️ Pirat Whist</target>
+        <note/>
+      </trans-unit>
+      <trans-unit id="👑 %@" xml:space="preserve">
+        <source>👑 %@</source>
+        <target state="new">👑 %@</target>
+        <note/>
+      </trans-unit>
+    </body>
+  </file>
+  <file original="Resources/PiratWhist-InfoPlist.xcstrings" source-language="da" target-language="da" datatype="plaintext">
+    <header>
+      <tool tool-id="com.apple.dt.xcode" tool-name="Xcode" tool-version="26.3" build-num="17C529"/>
+    </header>
+    <body>
+      <trans-unit id="CFBundleDisplayName" xml:space="preserve">
+        <source>PiratWhist</source>
+        <target state="new">PiratWhist</target>
+        <note>Bundle display name</note>
+      </trans-unit>
+      <trans-unit id="CFBundleName" xml:space="preserve">
+        <source>PiratWhist</source>
+        <target state="new">PiratWhist</target>
+        <note>Bundle name</note>
+      </trans-unit>
+      <trans-unit id="NSCalendarsFullAccessUsageDescription" xml:space="preserve">
+        <source>PiratWhist vil gerne have adgang til din kalender for at oprette/redigere aftaler</source>
+        <target state="new">PiratWhist vil gerne have adgang til din kalender for at oprette/redigere aftaler</target>
+        <note>Privacy - Calendars Full Access Usage Description</note>
+      </trans-unit>
+      <trans-unit id="NSCalendarsWriteOnlyAccessUsageDescription" xml:space="preserve">
+        <source>PiratWhist vil gerne have adgang til din kalender for at oprette/redigere aftaler</source>
+        <target state="new">PiratWhist vil gerne have adgang til din kalender for at oprette/redigere aftaler</target>
+        <note>Privacy - Calendars Write Only Usage Description</note>
+      </trans-unit>
+      <trans-unit id="NSFileProviderDomainUsageDescription" xml:space="preserve">
+        <source>PiratWhist bruger filadgang til backup og gendannelse af data.</source>
+        <target state="new">PiratWhist bruger filadgang til backup og gendannelse af data.</target>
+        <note>Privacy - Access to a File Provide Domain Usage</note>
+      </trans-unit>
+      <trans-unit id="NSFileProviderPresenceUsageDescription" xml:space="preserve">
+        <source>PiratWhist bruger filadgang til backup og gendannelse af data.</source>
+        <target state="new">PiratWhist bruger filadgang til backup og gendannelse af data.</target>
+        <note>Privacy - Access to a File Provide Domain Usage</note>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,80 +1,52 @@
 import SwiftUI
+import SwiftData
 
 struct SelectedGameStatisticsView: View {
+    @ObservedObject private var settings = AppSettings.shared
+    @Query(sort: \Player.name) private var players: [Player]
     let games: [Game]
     let activeGame: Game
 
     @Binding var selectedGame: Game?
+    @Binding var selectedRound: Round?
+    @Binding var selectedTab: MainTab
 
+    
     var body: some View {
         Section("Valgt spil") {
             GameBrowseBar(
                 games: games,
                 selectedGame: $selectedGame
             ) {}
-            
-            NavigationLink {
-                GameReportView(game: activeGame)
-            } label: {
-                Label("Kamprapport", systemImage: "doc.text")
-            }
-            GameSummaryStatisticsView(game: activeGame)
-            StatisticValueCard(title: "Antal runder") {
-                Text("\(activeGame.sortedRounds.count)")
-                    .font(.system(size: 40, weight: .bold, design: .rounded))
-            }
-        }
-        
-        Section("Detaljer om valgt spil") {
-            StatisticValueCard(title: "Podie") {
-                VStack(alignment: .leading, spacing: 12) {
-                    ForEach(
-                        Array(GameStatisticsEngine.rankings(in: activeGame).prefix(3).enumerated()),
-                        id: \.element.id
-                    ) { index, player in
-                        HStack {
-                            Text(medal(for: index + 1))
-                                .font(.title3)
-                                .frame(width: 28)
 
-                            Text(player.name)
+            GameSummaryStatisticsView(
+                game: activeGame)
 
-                            Spacer()
+            SelectedGameQuickStatsCard(
+                roundCount: activeGame.sortedRounds.count,
+                highestScore: GameStatisticsEngine.highestScore(in: activeGame),
+                lowestScore: GameStatisticsEngine.lowestScore(in: activeGame)
+            )
 
-                            Text("\(player.score)")
-                                .fontWeight(.semibold)
-                        }
-                    }
-                }
-            }
-
-            StatisticValueCard(title: "Højeste score") {
-                Text("\(GameStatisticsEngine.highestScore(in: activeGame))")
-                    .font(.system(size: 40, weight: .bold, design: .rounded))
-            }
-
-            StatisticValueCard(title: "Laveste score") {
-                Text("\(GameStatisticsEngine.lowestScore(in: activeGame))")
-                    .font(.system(size: 40, weight: .bold, design: .rounded))
-            }
-
-            StatisticValueCard(title: "Største sejrsmargin") {
-                Text("\(GameStatisticsEngine.winningMargin(in: activeGame))")
-                    .font(.system(size: 40, weight: .bold, design: .rounded))
-
-                Text("point mellem 1. og 2. plads")
-                    .font(.caption)
-                    .foregroundStyle(.secondary)
-            }
-
-            StatisticsCard {
-                Text("Pointudvikling")
-                    .font(.headline)
-
-                ScoreDevelopmentChart(
-                    points: GameStatisticsEngine.scoreDevelopment(for: activeGame)
-                )
-            }
         }
     }
+}
+
+#Preview("Selected Game Statistics") {
+    @Previewable @State var selectedGame: Game? = PreviewData.game1
+    @Previewable @State var selectedRound: Round? = nil
+    @Previewable @State var selectedTab: MainTab = .statistics
+
+    NavigationStack {
+        List {
+            SelectedGameStatisticsView(
+                games: PreviewData.games,
+                activeGame: PreviewData.game1,
+                selectedGame: $selectedGame,
+                selectedRound: $selectedRound,
+                selectedTab: $selectedTab
+            )
+        }
+    }
+    .modelContainer(PreviewData.container)
 }

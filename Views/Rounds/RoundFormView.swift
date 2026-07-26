@@ -8,9 +8,11 @@ struct RoundFormView: View {
     
     @Binding var selectedGame: Game?
     @Binding var selectedRound: Round?
+    @Binding var selectedTab: MainTab
 
     @State private var form = RoundFormState()
-
+    @State private var showDeleteConfirmation = false
+    
     private var activeGame: Game? {
         selectedGame ?? games.first
     }
@@ -21,9 +23,9 @@ struct RoundFormView: View {
 
     private var navigationTitle: String {
         if let selectedRound {
-            return "Omgang \(selectedRound.roundNumber)"
+            return "Runde \(selectedRound.roundNumber)"
         }
-        return "Registrering"
+        return "Ny runde"
     }
 
     var body: some View {
@@ -41,20 +43,11 @@ struct RoundFormView: View {
                         },
                         onPartnerChanged: {
                             form.adjustDeclarerAndPartnerAfterPartnerChange()
-                        }
-                    )
-
-                    RoundActionsSection(
-                        isEditing: selectedRound != nil,
-                        canApprove: form.canApprove,
-                        onApprove: {
-                            approveRound(for: activeGame)
                         },
-                        onDelete: {
-                            if let selectedRound {
-                                GameStore.delete(selectedRound, from: activeGame, in: modelContext)
-                                resetForNextRound()
-                            }
+                        onBack: {
+                            selectedRound = nil
+                            resetForNextRound()
+                            selectedTab = .rounds
                         }
                     )
 
@@ -62,20 +55,33 @@ struct RoundFormView: View {
                         game: activeGame,
                         scorePreview: scorePreview
                     )
+                    
+                    RoundActionsSection(
+                        isEditing: selectedRound != nil,
+                        canApprove: form.canApprove,
+                        onApprove: {
+                            approveRound(for: activeGame)
+                        },
+                        onDelete: {
+                            requestDeleteSelectedRound()
+                        }
+                    )
                 } else {
-                    EmptyContentMessage(title: "Ingen spil", systemImage: "tablecells")
+                    EmptyContentMessage(title: String(localized: "Ingen spil"), systemImage: "tablecells")
                 }
             }
             .navigationTitle(navigationTitle)
             .toolbar {
-                ToolbarItem(placement: .topBarTrailing) {
-                    ToolbarIconButton(
-                          systemImage: "plus",
-                          accessibilityLabel: "Ny omgang"
-                      ) {
-                          resetForNextRound()
-                      }
-                    .disabled(activeGame == nil)
+                LogoToolbarItem()
+                if selectedRound != nil {
+                    ToolbarItem(placement: .topBarLeading) {
+                        Button {
+                            selectedRound = nil
+                            selectedTab = .rounds
+                        } label: {
+                            Image(systemName: "chevron.left")
+                        }
+                    }
                 }
             }
             .onAppear {
@@ -90,6 +96,24 @@ struct RoundFormView: View {
                 loadSelectedRoundOrDefaults()
             }
         }
+        .listRowSpacing(0)
+        .alert(
+            "Slet runde?",
+            isPresented: $showDeleteConfirmation,
+        ) {
+            Button("Slet runde", role: .destructive) {
+                if let activeGame {
+                    deleteSelectedRound(from: activeGame)
+                }
+            }
+
+            Button("Annuller", role: .cancel) {
+                showDeleteConfirmation = false
+            }
+        } message: {
+            Text("Runden bliver slettet permanent.")
+        }
+
     }
 
     private func ensureSelection() {
@@ -107,116 +131,179 @@ struct RoundFormView: View {
     }
 
     private func approveRound(for game: Game) {
+        guard let declarer = form.input.declarer else { return }
+
+        let partner = form.input.partner ?? 0
+    
         let result = scorePreview
 
         if let selectedRound {
-            form.apply(to: selectedRound, points: result.points)
+            form.apply(
+                to: selectedRound,
+                declarer: declarer,
+                partner: partner,
+                points: result.points
+            )
         } else {
-            let round = Round(
-                roundNumber: GameStore.nextRoundNumber(for: game),
-                declarer: form.input.declarer,
-                partner: form.input.partner,
+            _ = GameManager.createRound(
+                in: game,
+                declarer: declarer,
+                partner: partner,
                 bid: form.input.bid,
-                DeclarerAlone: form.input.DeclarerAlone && form.input.bid.hasPartner,
+                declarerAlone: form.input.declarerAlone,
                 trumpDoubled: form.input.trumpDoubled,
                 flipCount: form.input.flipCount,
                 tricks: form.input.tricks,
                 points: result.points,
-                game: game
+                modelContext: modelContext
             )
-
-            modelContext.insert(round)
-            game.rounds.append(round)
         }
 
-        GameStore.recalculateTotals(for: game)
-        GameStore.save(modelContext)
-        resetForNextRound()
+        let wasEditing = selectedRound != nil
+
+        GameManager.recalculateTotals(for: game)
+        GameManager.save(modelContext)
+
+        if wasEditing {
+            selectedRound = nil
+            resetForNextRound()
+            selectedTab = .rounds
+        } else {
+            resetForNextRound()
+        }
     }
 
     private func resetForNextRound() {
         selectedRound = nil
         form.reset()
     }
+  
+    private func requestDeleteSelectedRound() {
+        guard let activeGame,
+              selectedRound != nil else {
+            return
+        }
+
+        if AppSettings.shared.confirmDeletion {
+            showDeleteConfirmation = true
+        } else {
+            deleteSelectedRound(from: activeGame)
+        }
+    }
+    
+    private func deleteSelectedRound(from game: Game) {
+        guard let round = selectedRound else { return }
+        
+        GameManager.delete(round, from: game, in: modelContext)
+        GameManager.recalculateTotals(for: game)
+        GameManager.save(modelContext)
+        
+        selectedRound = nil
+        form.reset()
+        selectedTab = .rounds
+    }
 }
 
 private struct RoundFormState {
     var input = defaultInput
     private var baselineInput = defaultInput
-
+    
     var canApprove: Bool {
-        input != baselineInput
-    }
+        guard input != baselineInput else { return false }
+        guard input.declarer != nil else { return false }
 
+        return true
+    }
+    
     mutating func load(_ round: Round) {
         input = RoundInput(
             declarer: round.declarer,
             partner: round.partner,
             bid: round.bid,
-            DeclarerAlone: round.DeclarerAlone,
+            declarerAlone: round.declarerAlone,
             trumpDoubled: round.trumpDoubled,
             flipCount: round.flipCount,
             tricks: round.tricks
         )
-
+        
         adjustForBid()
         baselineInput = input
     }
-
+    
     mutating func reset() {
         input = Self.defaultInput
         adjustForBid()
         baselineInput = input
     }
-
-    mutating func apply(to round: Round, points: [Int]) {
-        round.declarer = input.declarer
-        round.partner = input.partner
+    
+    mutating func apply(
+        to round: Round,
+        declarer: Int,
+        partner: Int,
+        points: [Int]
+    ) {
+        round.declarer = declarer
+        round.partner = partner
         round.bid = input.bid
-        round.DeclarerAlone = input.DeclarerAlone && input.bid.hasPartner
+        round.declarerAlone = input.declarerAlone && input.bid.hasPartner
         round.trumpDoubled = input.trumpDoubled
         round.flipCount = input.flipCount
         round.tricks = input.tricks
         round.setPoints(points)
     }
-
+    
     mutating func adjustForBid() {
         if input.bid.hasPartner {
-            if input.partner == input.declarer {
-                input.partner = nextPlayer(after: input.declarer)
+            if let declarer = input.declarer,
+               let partner = input.partner,
+               partner == declarer {
+                input.partner = nextPlayer(after: declarer)
             }
         } else {
-            input.DeclarerAlone = false
+            input.declarerAlone = false
+            input.partner = nil
         }
 
         if input.bid.maximumAllowedTricks != nil {
             input.tricks = 0
+            input.declarerAlone = false
+            input.trumpDoubled = false
+            input.flipCount = 0
         } else {
             input.tricks = input.bid.id + 6
         }
     }
 
     mutating func adjustDeclarerAndPartnerAfterDeclarerChange() {
-        if input.bid.hasPartner, input.partner == input.declarer {
-            input.partner = nextPlayer(after: input.declarer)
+        guard input.bid.hasPartner,
+              let declarer = input.declarer,
+              let partner = input.partner,
+              partner == declarer else {
+            return
         }
+
+        input.partner = nextPlayer(after: declarer)
     }
 
     mutating func adjustDeclarerAndPartnerAfterPartnerChange() {
-        if input.bid.hasPartner, input.partner == input.declarer {
-            input.partner = nextPlayer(after: input.partner)
+        guard input.bid.hasPartner,
+              let declarer = input.declarer,
+              let partner = input.partner,
+              partner == declarer else {
+            return
         }
-    }
 
+        input.partner = nextPlayer(after: partner)
+    }
     private func nextPlayer(after player: Int) -> Int {
         player == 5 ? 1 : player + 1
     }
-
+    
     private static let defaultInput = RoundInput(
-        declarer: 1,
-        partner: 2,
+        declarer: nil,
+        partner: nil,
         bid: .nine,
-        DeclarerAlone: false,
+        declarerAlone: false,
         trumpDoubled: false,
         flipCount: 0,
         tricks: 9
@@ -231,30 +318,44 @@ private struct RoundDetailsSection: View {
     let onBidChanged: () -> Void
     let onDeclarerChanged: () -> Void
     let onPartnerChanged: () -> Void
-
+    let onBack: () -> Void
+    
     var body: some View {
-        Section("Omgang") {
-            TotalsStrip(game: game, players: players)
+
+        TotalsStrip(game: game, players: players)
+        
+        VStack(spacing: 40) {
             
             HStack {
                 Picker("Melder", selection: $input.declarer) {
-                    playerOptions
+                    Text("Ingen").tag(Optional<Int>.none)
+                    
+                    ForEach(1...5, id: \.self) { player in
+                        Text(game.name(for: player)).tag(Optional(player))
+                    }
                 }
                 .pickerStyle(.menu)
-                .onChange(of: input.declarer) {
-                    onDeclarerChanged()
+                .onChange(of: input.declarer) { _, _ in
+                    DispatchQueue.main.async {
+                        onDeclarerChanged()
+                    }
                 }
-
                 Picker("Makker", selection: $input.partner) {
-                    playerOptions
+                    Text("Ingen").tag(Optional<Int>.none)
+                    
+                    ForEach(1...5, id: \.self) { player in
+                        Text(game.name(for: player)).tag(Optional(player))
+                    }
                 }
                 .pickerStyle(.menu)
-                .onChange(of: input.partner) {
-                    onPartnerChanged()
+                .onChange(of: input.partner) { _, _ in
+                    DispatchQueue.main.async {
+                        onDeclarerChanged()
+                    }
                 }
                 .disabled(input.bid.maximumAllowedTricks != nil)
             }
-
+            
             Picker("Melding", selection: $input.bid) {
                 ForEach(Bid.allCases) { bid in
                     Text(bid.title).tag(bid)
@@ -263,34 +364,87 @@ private struct RoundDetailsSection: View {
             .onChange(of: input.bid) {
                 onBidChanged()
             }
-
+            
             HStack {
-                Toggle("Klør", systemImage: "suit.club.fill", isOn: $input.trumpDoubled)
-                    .toggleStyle(.button)
-                    .tint(input.trumpDoubled ? .green : .gray)
-
-                Toggle("Alene", systemImage: "person.2.slash.fill", isOn: $input.DeclarerAlone)
-                    .toggleStyle(.button)
-                    .tint(input.DeclarerAlone ? .red : .gray)
-
-                Picker("Vip", selection: $input.flipCount) {
-                    ForEach(0...3, id: \.self) { number in
-                        Text("\(number)")
+                Button {
+                    input.trumpDoubled.toggle()
+                } label: {
+                    Text("Klør")
+                    Image(systemName: "suit.club.fill")
+                        .font(.title3)
+                        .frame(maxWidth: 40)
+                        .padding(.vertical, 8)
+                        .background(
+                            RoundedRectangle(cornerRadius: 8)
+                                .fill(input.trumpDoubled ? .accentColor : Color(.systemGray6))
+                        )
+                        .foregroundStyle(input.trumpDoubled ? .white : .primary)
+                }
+                .buttonStyle(.plain)
+                .disabled(
+                    input.bid.maximumAllowedTricks != nil ||
+                    input.declarer == nil)
+                
+                
+                Button {
+                    input.declarerAlone.toggle()
+                } label: {
+                    Text("Pas")
+                    Image(systemName: "person.2.slash.fill")
+                        .font(.footnote)
+                        .frame(maxWidth: 40)
+                        .padding(.vertical, 8)
+                        .background(
+                            RoundedRectangle(cornerRadius: 8)
+                                .fill(input.declarerAlone ? .accentColor : Color(.systemGray6))
+                        )
+                        .foregroundStyle(input.declarerAlone ? .white : .primary)
+                }
+                .buttonStyle(.plain)
+                .disabled(input.partner == nil)
+                
+                
+                HStack(spacing: 2) {
+                    Text("Vip ")
+                    ForEach(0...3, id: \.self) { value in
+                        let isSelected = input.flipCount == value
+                        
+                        Button {
+                            input.flipCount = value
+                        } label: {
+                            Text("\(value)")
+                                .font(.subheadline.weight(isSelected ? .bold : .regular))
+                                .frame(maxWidth: .infinity)
+                                .padding(.vertical, 8)
+                                .background(
+                                    RoundedRectangle(cornerRadius: 8)
+                                        .fill(
+                                            isSelected
+                                            ? Color.accentColor
+                                            : Color(.systemGray6)
+                                        )
+                                )
+                                .foregroundStyle(isSelected ? .white : .primary)
+                        }
                     }
+                    .padding(0)
+                    
                 }
-                .pickerStyle(.menu)
-                .tint(input.flipCount > 0 ? .blue : .gray)
             }
-            .disabled(input.bid.maximumAllowedTricks != nil)
+            .buttonStyle(.plain)
+            .disabled(
+                input.bid.maximumAllowedTricks != nil ||
+                input.declarer == nil
+            )
+        }
 
-            Picker("Stik", selection: $input.tricks) {
-                ForEach(0...13, id: \.self) { number in
-                    Text("\(number) stik")
-                }
+        Picker("Stik", selection: $input.tricks) {
+            ForEach(0...13, id: \.self) { number in
+                Text("\(number) stik")
             }
         }
     }
-
+    
     private var playerOptions: some View {
         ForEach(1...5, id: \.self) { player in
             Text(game.name(for: player)).tag(player)
@@ -305,13 +459,14 @@ private struct RoundActionsSection: View {
     let onDelete: () -> Void
 
     var body: some View {
-        Section {
-            HStack {
+            HStack(spacing: 12) {
                 Button {
                     onApprove()
                 } label: {
                     Label(isEditing ? "Opdater" : "Godkend", systemImage: "checkmark.circle")
                         .imageScale(.large)
+                        .font(.headline)
+                        .frame(maxWidth: .infinity)
                 }
                 .buttonStyle(.borderedProminent)
                 .tint(.green)
@@ -324,15 +479,16 @@ private struct RoundActionsSection: View {
                         onDelete()
                     } label: {
                         Label("Slet", systemImage: "trash")
+                            .frame(maxWidth: .infinity)
                     }
-                    .buttonStyle(.borderedProminent)
+                    .buttonStyle(.bordered)
                     .tint(.red)
                     .padding(.vertical, 4)
                     .font(.headline)
                 }
             }
-        }
     }
+
 }
 
 private struct ScorePreviewSection: View {
@@ -342,13 +498,13 @@ private struct ScorePreviewSection: View {
     @Query(sort: \Player.name) private var players: [Player]
 
     var body: some View {
-        Section("Point beregning") {
-            ScoreColumns(names: game.playerNames, values: scorePreview.points, players: players)
-
+        Section("Rundens point") {
             HStack(spacing: 40) {
                 LabeledContent("Grundpoint", value: "\(scorePreview.basePoints)")
-                LabeledContent("Multiplikator", value: "x\(scorePreview.multiplier)")
+                LabeledContent("Multiplikator", value: "x \(scorePreview.multiplier)")
             }
+            ScoreColumns(names: game.playerNames, values: scorePreview.points, players: players)
+
             .font(.footnote)
         }
         .font(.subheadline)
@@ -359,3 +515,4 @@ private struct ScorePreviewSection: View {
     ContentView(selectedTab: .register)
         .modelContainer(PreviewData.container)
 }
+

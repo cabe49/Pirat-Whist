@@ -8,7 +8,9 @@ final class Player {
     var name: String
     var email: String
     var phone: String
+    var address: String
     var colorRawValue: Int
+    var symbol: String
     var isActive: Bool
 
     var createdAt: Date
@@ -19,20 +21,24 @@ final class Player {
         name: String,
         email: String = "",
         phone: String = "",
-        ColorRawValue: Int = 0,
+        address: String = "",
+        colorRawValue: Int = 0,
+        symbol: String = "",
+        isActive: Bool = true,
         createdAt: Date = .now
     ) {
         self.id = id
         self.name = name
         self.email = email
         self.phone = phone
-        self.colorRawValue = PlayerColor.blue.rawValue
+        self.address = address
+        self.colorRawValue = colorRawValue
+        self.symbol = symbol
         self.isActive = true
         self.createdAt = createdAt
         self.updatedAt = createdAt
     }
 }
-
 extension Player {
     var displayName: String {
         name.trimmingCharacters(in: .whitespacesAndNewlines)
@@ -57,6 +63,11 @@ extension Player {
             .joined()
             .uppercased()
     }
+    
+    var postalAddress: String? {
+        let trimmed = address.trimmingCharacters(in: .whitespacesAndNewlines)
+        return trimmed.isEmpty ? nil : trimmed
+    }
 }
 
 extension Player {
@@ -69,3 +80,15 @@ extension Player {
         }
     }
 }
+
+extension Player {
+    var playerSymbol: PlayerSymbol {
+        get {
+            PlayerSymbol(rawValue: symbol) ?? .spade
+        }
+        set {
+            symbol = newValue.rawValue
+        }
+    }
+}
+

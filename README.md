@@ -5,12 +5,12 @@ SwiftUI-app til iOS og iPadOS til at føre regnskab i Pirat Whist.
 ## Funktioner
 
 - SwiftData-persistens med `Game` som master og `Round` som detail.
-- Cascade delete fra spil til omgange via SwiftData-relationen.
+- Cascade delete fra spil til runder via SwiftData-relationen.
 - Redigerbare spillernavne pr. spil.
-- TabView med spiloversigt, omgangsoversigt og registrering.
-- Bladre-funktion mellem gemte spil fra omgangs- og registreringsfanerne.
-- Sletning af vilkårlige spil og omgange, hvor totalerne genberegnes.
-- Pointpreview inden en omgang godkendes.
+- TabView med spiloversigt, omgangsoversigt, registrering og statistik.
+- Bladre-funktion mellem gemte spil fra runde- og registreringsfanerne.
+- Sletning af vilkårlige spil og runder, hvor totalerne genberegnes.
+- Pointpreview inden en runde godkendes.
 
 ## Scoring
 

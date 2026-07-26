@@ -1,18 +1,22 @@
-
 import Foundation
 import SwiftData
 
 @Model
 final class Game {
     @Attribute(.unique) var id: UUID
+
     var createdAt: Date
     var updatedAt: Date
+    var startTime: Date
+    var endTime: Date?
 
-    var player1Name: String
-    var player2Name: String
-    var player3Name: String
-    var player4Name: String
-    var player5Name: String
+    var player1: Player?
+    var player2: Player?
+    var player3: Player?
+    var player4: Player?
+    var player5: Player?
+
+    var host: Player?
 
     var result1: Int
     var result2: Int
@@ -26,16 +30,22 @@ final class Game {
     init(
         id: UUID = UUID(),
         createdAt: Date = .now,
-        playerNames: [String] = Game.defaultPlayerNames
+        startTime: Date = .now,
+        endTime: Date? = nil
     ) {
         self.id = id
         self.createdAt = createdAt
         self.updatedAt = createdAt
-        self.player1Name = playerNames[safe: 0] ?? "Spiller 1"
-        self.player2Name = playerNames[safe: 1] ?? "Spiller 2"
-        self.player3Name = playerNames[safe: 2] ?? "Spiller 3"
-        self.player4Name = playerNames[safe: 3] ?? "Spiller 4"
-        self.player5Name = playerNames[safe: 4] ?? "Spiller 5"
+        self.startTime = startTime
+        self.endTime = endTime
+
+        self.player1 = nil
+        self.player2 = nil
+        self.player3 = nil
+        self.player4 = nil
+        self.player5 = nil
+        self.host = nil
+
         self.result1 = 0
         self.result2 = 0
         self.result3 = 0
@@ -46,10 +56,18 @@ final class Game {
 }
 
 extension Game {
-    static let defaultPlayerNames = ["Spiller 1", "Spiller 2", "Spiller 3", "Spiller 4", "Spiller 5"]
+    var players: [Player?] {
+        [player1, player2, player3, player4, player5]
+    }
 
     var playerNames: [String] {
-        [player1Name, player2Name, player3Name, player4Name, player5Name]
+        players.enumerated().map { index, player in
+            player?.displayName ?? "Spiller \(index + 1)"
+        }
+    }
+
+    var activePlayers: [Player] {
+        players.compactMap { $0 }
     }
 
     var totals: [Int] {
@@ -67,6 +85,10 @@ extension Game {
 
     var listTitle: String {
         "Spil \(createdAt.formatted(date: .abbreviated, time: .shortened))"
+    }
+
+    var listTitleDate: String {
+        "Spil \(createdAt.formatted(date: .abbreviated, time: .omitted))"
     }
 
     func name(for playerNumber: Int) -> String {

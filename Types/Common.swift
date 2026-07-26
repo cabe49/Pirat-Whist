@@ -1,4 +1,5 @@
 import Foundation
+import SwiftUI
 import SwiftData
 
 enum AlertType: Identifiable {
@@ -13,29 +14,26 @@ enum AlertType: Identifiable {
     }
 }
 
-enum PersistenceController {
-
-    static let storeURL: URL = {
-        let appSupport = FileManager.default.urls(
-            for: .applicationSupportDirectory,
-            in: .userDomainMask
-        ).first!
-        return appSupport.appendingPathComponent(Bundle.main.infoDictionary?["CFBundleDisplayName"] as! String + ".store")
-    }()
+struct ApplyToAllViews: ViewModifier {
     
-    static let backupURL: URL = {
-        let documents = FileManager.default.urls(
-            for: .documentDirectory,
-            in: .userDomainMask
-    ).first!
-    return documents.appendingPathComponent(Bundle.main.infoDictionary?["CFBundleDisplayName"] as! String)
-    }()
-    
-}
+    @Environment(\.dismiss) private var dismiss
 
-
-extension Array {
-    subscript(safe index: Index) -> Element? {
-        indices.contains(index) ? self[index] : nil
+    func body(content: Content) -> some View {
+        content
+            .navigationBarBackButtonHidden(true)
+            .toolbar {
+                ToolbarItem(placement: .topBarLeading) {
+                        Button(action:{
+                            dismiss()
+                        }) {
+                            ZStack {
+                                Circle()
+                                    .stroke(lineWidth: 2)
+                                Image(systemName: "chevron.backward")
+                            }
+                            .frame(width:40, height:40)
+                        }
+                }
+            }
     }
 }

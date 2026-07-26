@@ -2,8 +2,12 @@ import SwiftUI
 import SwiftData
 
 struct StatisticsView: View {
+    @ObservedObject private var settings = AppSettings.shared
     @Query(sort: \Game.createdAt, order: .reverse) private var games: [Game]
     @Binding var selectedGame: Game?
+    @Binding var selectedRound: Round?
+    @Binding var selectedTab: MainTab
+
 
     private var activeGame: Game? {
         selectedGame ?? games.first
@@ -16,7 +20,9 @@ struct StatisticsView: View {
                     SelectedGameStatisticsView(
                         games: games,
                         activeGame: activeGame,
-                        selectedGame: $selectedGame
+                        selectedGame: $selectedGame,
+                        selectedRound: $selectedRound,
+                        selectedTab: $selectedTab
                     )
                     OverviewStatisticsView(games: games)
 
@@ -26,12 +32,15 @@ struct StatisticsView: View {
                     RecordStatisticsView(games: games)
                 } else {
                     EmptyContentMessage(
-                        title: "Ingen statistik",
+                        title: String(localized: "Ingen statistik"),
                         systemImage: "chart.line.uptrend.xyaxis"
                     )
                 }
             }
             .navigationTitle("Statistik")
+            .toolbar {
+                LogoToolbarItem()
+            }
             .onAppear {
                 if selectedGame == nil {
                     selectedGame = games.first
@@ -39,4 +48,17 @@ struct StatisticsView: View {
             }
         }
     }
+}
+
+#Preview("Statistics") {
+    @Previewable @State var selectedGame: Game? = PreviewData.game1
+    @Previewable @State var selectedRound: Round? = nil
+    @Previewable @State var selectedTab: MainTab = .statistics
+
+    StatisticsView(
+        selectedGame: $selectedGame,
+        selectedRound: $selectedRound,
+        selectedTab: $selectedTab
+    )
+    .modelContainer(PreviewData.container)
 }

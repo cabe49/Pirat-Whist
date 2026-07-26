@@ -1,0 +1,301 @@
+{
+  "sourceLanguage" : "da",
+  "strings" : {
+    "%@ + %@" : {
+      "localizations" : {
+        "da" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "%1$@ + %2$@"
+          }
+        }
+      }
+    },
+    "%lld" : {
+
+    },
+    "%lld point" : {
+
+    },
+    "%lld runder" : {
+
+    },
+    "%lld stik" : {
+
+    },
+    "🏴‍☠️ Pirat Whist" : {
+
+    },
+    "👑 %@" : {
+
+    },
+    "Adresse" : {
+
+    },
+    "Aktiv spiller" : {
+
+    },
+    "Aktive spillere" : {
+
+    },
+    "Alene" : {
+
+    },
+    "Annuller" : {
+
+    },
+    "Antal spil" : {
+
+    },
+    "Backup" : {
+
+    },
+    "Database" : {
+
+    },
+    "Den nuværende database bliver erstattet af backup’en." : {
+
+    },
+    "Den nuværende database bliver erstattet af den importerede backup." : {
+
+    },
+    "Detaljer om valgt spil" : {
+
+    },
+    "Eksporter backup" : {
+
+    },
+    "Email" : {
+
+    },
+    "Farve" : {
+
+    },
+    "Forrige spil" : {
+
+    },
+    "Gem kalenderaftale og opret næste spil" : {
+
+    },
+    "Gem spillere" : {
+
+    },
+    "Gendan" : {
+
+    },
+    "Gendan backup" : {
+
+    },
+    "Gendan backup?" : {
+
+    },
+    "Gendan lokal backup" : {
+
+    },
+    "Gendanner database..." : {
+
+    },
+    "Godkend" : {
+
+    },
+    "Grundpoint" : {
+
+    },
+    "Handlinger" : {
+
+    },
+    "Importer backup" : {
+
+    },
+    "Importer backup?" : {
+
+    },
+    "Importer og gendan" : {
+
+    },
+    "Inaktiv" : {
+
+    },
+    "Inaktive spillere" : {
+
+    },
+    "Inaktive spillere bevares i historikken, men kan skjules ved oprettelse af nye spil." : {
+
+    },
+    "Indlæser database..." : {
+
+    },
+    "Ingen" : {
+
+    },
+    "Ingen valgt" : {
+
+    },
+    "Kalenderfejl" : {
+
+    },
+    "Kamp rapport" : {
+
+    },
+    "Kampens nøgletal" : {
+
+    },
+    "Kampens statistik" : {
+
+    },
+    "Kamprapport" : {
+
+    },
+    "Klør" : {
+
+    },
+    "Lokation" : {
+
+    },
+    "Luk" : {
+
+    },
+    "Makker" : {
+
+    },
+    "Makkerpar" : {
+
+    },
+    "Melder" : {
+
+    },
+    "Melding" : {
+
+    },
+    "Multiplikator" : {
+
+    },
+    "Næste søslag" : {
+
+    },
+    "Næste spil" : {
+
+    },
+    "Navn" : {
+
+    },
+    "Ny runde" : {
+
+    },
+    "Ny spiller" : {
+
+    },
+    "OK" : {
+
+    },
+    "Opdater" : {
+
+    },
+    "Opret lokal backup" : {
+
+    },
+    "Overblik" : {
+
+    },
+    "Podie" : {
+
+    },
+    "Point" : {
+
+    },
+    "Point beregning" : {
+
+    },
+    "point mellem 1. og 2. plads" : {
+
+    },
+    "Pointudvikling" : {
+
+    },
+    "Pointudvikling over alle spil" : {
+
+    },
+    "Rediger spiller" : {
+
+    },
+    "Redigér spillere" : {
+
+    },
+    "Registrering" : {
+
+    },
+    "Rekorder" : {
+
+    },
+    "Ret runde %lld" : {
+
+    },
+    "Runde" : {
+
+    },
+    "Runde %lld" : {
+
+    },
+    "Runder" : {
+
+    },
+    "Se resultat, placeringer og opret næste spil" : {
+
+    },
+    "Slet" : {
+
+    },
+    "Slet spil" : {
+
+    },
+    "Spil" : {
+
+    },
+    "Spil detaljer" : {
+
+    },
+    "Spiller" : {
+
+    },
+    "Spillere" : {
+
+    },
+    "Statistik" : {
+
+    },
+    "Stik" : {
+
+    },
+    "Symbol" : {
+
+    },
+    "Telefon" : {
+
+    },
+    "Tidspunkt" : {
+
+    },
+    "Vælg spiller" : {
+
+    },
+    "Vært" : {
+
+    },
+    "Vært: %@" : {
+
+    },
+    "Valgt spil" : {
+
+    },
+    "Vinder" : {
+
+    },
+    "Vip" : {
+
+    },
+    "Vis runder" : {
+
+    }
+  },
+  "version" : "1.1"
+}
