@@ -226,7 +226,6 @@ private struct RoundFormState {
             tricks: round.tricks
         )
         
-        adjustForBid()
         baselineInput = input
     }
     
@@ -370,42 +369,49 @@ private struct RoundDetailsSection: View {
                     input.trumpDoubled.toggle()
                 } label: {
                     Text("Klør")
+                    
                     Image(systemName: "suit.club.fill")
                         .font(.title3)
                         .frame(maxWidth: 40)
                         .padding(.vertical, 8)
                         .background(
                             RoundedRectangle(cornerRadius: 8)
-                                .fill(input.trumpDoubled ? .accentColor : Color(.systemGray6))
+                                .fill(
+                                    input.trumpDoubled
+                                    ? .accentColor
+                                    : Color(.systemGray6)
+                                )
                         )
-                        .foregroundStyle(input.trumpDoubled ? .white : .primary)
+                        .foregroundStyle(
+                            input.trumpDoubled ? .white : .primary
+                        )
                 }
-                .buttonStyle(.plain)
-                .disabled(
-                    input.bid.maximumAllowedTricks != nil ||
-                    input.declarer == nil)
-                
                 
                 Button {
                     input.declarerAlone.toggle()
                 } label: {
                     Text("Pas")
+                    
                     Image(systemName: "person.2.slash.fill")
                         .font(.footnote)
                         .frame(maxWidth: 40)
                         .padding(.vertical, 8)
                         .background(
                             RoundedRectangle(cornerRadius: 8)
-                                .fill(input.declarerAlone ? .accentColor : Color(.systemGray6))
+                                .fill(
+                                    input.declarerAlone
+                                    ? .accentColor
+                                    : Color(.systemGray6)
+                                )
                         )
-                        .foregroundStyle(input.declarerAlone ? .white : .primary)
+                        .foregroundStyle(
+                            input.declarerAlone ? .white : .primary
+                        )
                 }
-                .buttonStyle(.plain)
-                .disabled(input.partner == nil)
-                
                 
                 HStack(spacing: 2) {
-                    Text("Vip ")
+                    Text("Vip")
+                    
                     ForEach(0...3, id: \.self) { value in
                         let isSelected = input.flipCount == value
                         
@@ -413,7 +419,11 @@ private struct RoundDetailsSection: View {
                             input.flipCount = value
                         } label: {
                             Text("\(value)")
-                                .font(.subheadline.weight(isSelected ? .bold : .regular))
+                                .font(
+                                    .subheadline.weight(
+                                        isSelected ? .bold : .regular
+                                    )
+                                )
                                 .frame(maxWidth: .infinity)
                                 .padding(.vertical, 8)
                                 .background(
@@ -424,20 +434,28 @@ private struct RoundDetailsSection: View {
                                             : Color(.systemGray6)
                                         )
                                 )
-                                .foregroundStyle(isSelected ? .white : .primary)
+                                .foregroundStyle(
+                                    isSelected ? .white : .primary
+                                )
                         }
                     }
-                    .padding(0)
-                    
                 }
             }
             .buttonStyle(.plain)
-            .disabled(
-                input.bid.maximumAllowedTricks != nil ||
-                input.declarer == nil
-            )
+            .disabled(controlsAreDisabled)
+            .opacity(controlsAreDisabled ? 0.35 : 1)
+            .overlay {
+                if controlsAreDisabled {
+                    Color.primary
+                        .opacity(0.001)
+                        .contentShape(Rectangle())
+                        .onTapGesture {
+                            // Opsnapper bevidst trykket
+                        }
+                }
+            }
         }
-
+//        
         Picker("Stik", selection: $input.tricks) {
             ForEach(0...13, id: \.self) { number in
                 Text("\(number) stik")
@@ -449,6 +467,11 @@ private struct RoundDetailsSection: View {
         ForEach(1...5, id: \.self) { player in
             Text(game.name(for: player)).tag(player)
         }
+    }
+    
+    private var controlsAreDisabled: Bool {
+        input.bid.maximumAllowedTricks != nil ||
+        input.declarer == nil
     }
 }
 

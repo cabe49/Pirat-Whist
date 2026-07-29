@@ -8,7 +8,7 @@ enum GameReportTextBuilder {
         
         lines.append(String(localized: "Pirat Whist – Kamprapport"))
         lines.append("")
-        lines.append("Spillet den \(game.createdAt.formatted(date: .long, time: .omitted))")
+        lines.append(String(localized: "Spillet den \(game.createdAt.formatted(date: .long, time: .omitted))"))
         lines.append("")
 
         if let duration = durationText(for: game) {

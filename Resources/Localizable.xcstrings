@@ -1787,6 +1787,16 @@
         }
       }
     },
+    "Spil %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Game %@"
+          }
+        }
+      }
+    },
     "Spil detaljer" : {
       "localizations" : {
         "en" : {
@@ -1807,12 +1817,32 @@
         }
       }
     },
+    "Spiller %lld" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Player %lld"
+          }
+        }
+      }
+    },
     "Spillere" : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Players"
+          }
+        }
+      }
+    },
+    "Spillet den %@" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Played on"
           }
         }
       }
@@ -2119,7 +2149,7 @@
         }
       }
     },
-    "Vip " : {
+    "Vip" : {
       "localizations" : {
         "en" : {
           "stringUnit" : {

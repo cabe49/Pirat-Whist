@@ -62,7 +62,7 @@ extension Game {
 
     var playerNames: [String] {
         players.enumerated().map { index, player in
-            player?.displayName ?? "Spiller \(index + 1)"
+            player?.displayName ?? String(localized: "Spiller \(index + 1)")
         }
     }
 
@@ -84,17 +84,22 @@ extension Game {
     }
 
     var listTitle: String {
-        "Spil \(createdAt.formatted(date: .abbreviated, time: .shortened))"
+        String(localized: "Spil \(createdAt.formatted(date: .abbreviated, time: .shortened))")
     }
 
     var listTitleDate: String {
-        "Spil \(createdAt.formatted(date: .abbreviated, time: .omitted))"
+        String(localized: "Spil \(createdAt.formatted(date: .abbreviated, time: .omitted))")
     }
 
     func name(for playerNumber: Int) -> String {
-        playerNames[safe: playerNumber - 1] ?? "Spiller \(playerNumber)"
-    }
+        guard (1...5).contains(playerNumber) else {
+            return String(localized: "Ingen")
+        }
 
+        return playerNames[safe: playerNumber - 1]
+            ?? String(localized: "Spiller \(playerNumber)")
+    }
+    
     func setTotals(_ totals: [Int]) {
         result1 = totals[safe: 0] ?? 0
         result2 = totals[safe: 1] ?? 0

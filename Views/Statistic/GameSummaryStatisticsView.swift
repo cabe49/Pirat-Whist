@@ -9,7 +9,7 @@ struct GameSummaryStatisticsView: View {
     var body: some View {
         Section() {
 
-            StatisticValueCard(title: "Podie") {
+            StatisticValueCard(title: String(localized: "Podie")) {
                 let rankings = Array(GameStatisticsEngine.rankings(in: game).prefix(settings.statisticsTopCount).enumerated())
 
                 VStack(spacing: 10) {
@@ -23,7 +23,7 @@ struct GameSummaryStatisticsView: View {
                             VStack(alignment: .leading, spacing: 2) {
                                 Text(player.name)
                                     .font(FontProvider.scoreFont(for: index))
-                                    .foregroundStyle(.black)
+                                    .foregroundStyle(.foreground)
                                 if index == 0 {
                                     Text("Vinder")
                                         .font(.caption2.weight(.semibold))

@@ -1,7 +1,5 @@
 import SwiftUI
 
-import SwiftUI
-
 struct GameReportShareView: View {
     @ObservedObject private var settings = AppSettings.shared
     let game: Game

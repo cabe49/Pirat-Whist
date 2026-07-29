@@ -17,7 +17,7 @@ struct GameBrowseBar: View {
             }
             .buttonStyle(.borderless)
             .disabled(!canSelectOlder)
-            .accessibilityLabel("Forrige spil")
+            .accessibilityLabel(String(localized: "Forrige spil"))
 
             Menu {
                 ForEach(games, id: \.id) { game in
@@ -46,7 +46,7 @@ struct GameBrowseBar: View {
             }
             .buttonStyle(.borderless)
             .disabled(!canSelectNewer)
-            .accessibilityLabel("Næste spil")
+            .accessibilityLabel(String(localized: "Næste spil"))
         }
         .padding(.vertical, 4)
     }

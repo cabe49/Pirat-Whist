@@ -18,7 +18,6 @@
 		0649B20C3014EA3700ED29B1 /* ResultSheetPresenter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0649B20B3014EA3400ED29B1 /* ResultSheetPresenter.swift */; };
 		0649B20E3014EF9F00ED29B1 /* ResultSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0649B20D3014EF9300ED29B1 /* ResultSheet.swift */; };
 		067277532FF9A07000487C2D /* Array+Safe.swift in Sources */ = {isa = PBXBuildFile; fileRef = 067277522FF9A06500487C2D /* Array+Safe.swift */; };
-		0672775A2FF9B9EA00487C2D /* ZIPFoundation in Frameworks */ = {isa = PBXBuildFile; productRef = 067277592FF9B9EA00487C2D /* ZIPFoundation */; };
 		0672776D2FFEC06400487C2D /* JSONBackupManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0672776C2FFEC06000487C2D /* JSONBackupManager.swift */; };
 		0672777C2FFFFAA500487C2D /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 0672777B2FFFFAA500487C2D /* LaunchScreen.storyboard */; };
 		069D81782FF0EAD6007B0B8D /* GameListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 06ADB85C2FF0DF11003401C1 /* GameListView.swift */; };
@@ -74,6 +73,7 @@
 		063918792FF2823B004BF1F3 /* Models */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Models; sourceTree = "<group>"; };
 		0639187A2FF282B9004BF1F3 /* Types */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Types; sourceTree = "<group>"; };
 		0647342C30136CD80074EFCC /* Core */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Core; sourceTree = "<group>"; };
+		0649B2193017D50100ED29B1 /* PiratWhist iPadOS */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = "PiratWhist iPadOS"; sourceTree = "<group>"; };
 		0660A7C02FF5A7FE002ABEF5 /* Assets */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Assets; sourceTree = "<group>"; };
 		067277372FF7E01800487C2D /* Calendar */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Calendar; sourceTree = "<group>"; };
 		0672774F2FF98F6100487C2D /* Backup */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Backup; sourceTree = "<group>"; };
@@ -87,7 +87,6 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				0672775A2FF9B9EA00487C2D /* ZIPFoundation in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -215,6 +214,7 @@
 				06ADB8662FF0DF11003401C1 /* Views */,
 				06ADAAB92FF0DEE5003401C1 /* PiratWhistApp.swift */,
 				06ADAAC02FF0DEE5003401C1 /* Statistics */,
+				0649B2193017D50100ED29B1 /* PiratWhist iPadOS */,
 				1A0000010000000000003003 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -290,7 +290,6 @@
 			mainGroup = 1A0000010000000000003001;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
-				067277582FF9B9EA00487C2D /* XCRemoteSwiftPackageReference "ZIPFoundation" */,
 			);
 			productRefGroup = 1A0000010000000000003003 /* Products */;
 			projectDirPath = "";
@@ -573,25 +572,6 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
-
-/* Begin XCRemoteSwiftPackageReference section */
-		067277582FF9B9EA00487C2D /* XCRemoteSwiftPackageReference "ZIPFoundation" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/weichsel/ZIPFoundation";
-			requirement = {
-				kind = upToNextMajorVersion;
-				minimumVersion = 0.9.20;
-			};
-		};
-/* End XCRemoteSwiftPackageReference section */
-
-/* Begin XCSwiftPackageProductDependency section */
-		067277592FF9B9EA00487C2D /* ZIPFoundation */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 067277582FF9B9EA00487C2D /* XCRemoteSwiftPackageReference "ZIPFoundation" */;
-			productName = ZIPFoundation;
-		};
-/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 1A0000010000000000005001 /* Project object */;
 }

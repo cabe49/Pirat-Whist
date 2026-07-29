@@ -6,10 +6,12 @@
       "scale" : "1x"
     },
     {
+      "filename" : "AppIcon-iphone-60x60@3x.png",
       "idiom" : "universal",
       "scale" : "2x"
     },
     {
+      "filename" : "AppIcon-iphone-60x60@3x 1.png",
       "idiom" : "universal",
       "scale" : "3x"
     }
